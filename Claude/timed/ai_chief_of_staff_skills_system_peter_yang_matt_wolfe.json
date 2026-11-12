@@ -1,0 +1,4511 @@
+{
+  "title": "He Built an AI System That Runs His Entire Business - YouTube",
+  "snippets": [
+    {
+      "text": "So I'm a total sucker for a good",
+      "start": 0.1,
+      "duration": 2.8
+    },
+    {
+      "text": "workflow. You know, things like",
+      "start": 1.6,
+      "duration": 3.6
+    },
+    {
+      "text": "automations and command centers and",
+      "start": 2.9,
+      "duration": 4.8
+    },
+    {
+      "text": "chief of staff setups. Like, I love this",
+      "start": 5.2,
+      "duration": 4.8
+    },
+    {
+      "text": "stuff. Now, Peter Yang, [music] he spent",
+      "start": 7.7,
+      "duration": 4.7
+    },
+    {
+      "text": "over 10 years as a product manager in",
+      "start": 10,
+      "duration": 4.4
+    },
+    {
+      "text": "the Bay Area, most recently over at",
+      "start": 12.4,
+      "duration": 4
+    },
+    {
+      "text": "Roblox. And earlier this year, he",
+      "start": 14.4,
+      "duration": 3.9
+    },
+    {
+      "text": "actually quit his job to make content",
+      "start": 16.4,
+      "duration": 3.8
+    },
+    {
+      "text": "full-time. The way he runs what's",
+      "start": 18.3,
+      "duration": 4.1
+    },
+    {
+      "text": "basically a one-person business is this",
+      "start": 20.2,
+      "duration": 4.2
+    },
+    {
+      "text": "whole AI system that he's built that",
+      "start": 22.4,
+      "duration": 4.6
+    },
+    {
+      "text": "kind of runs like everything for him.",
+      "start": 24.4,
+      "duration": 4.5
+    },
+    {
+      "text": "Twice a day, it reads his email,",
+      "start": 27,
+      "duration": 3.9
+    },
+    {
+      "text": "calendar, and Slack, and then tells him",
+      "start": 28.9,
+      "duration": 4
+    },
+    {
+      "text": "what he needs to go deal with. He's got",
+      "start": 30.9,
+      "duration": 4.3
+    },
+    {
+      "text": "this advisor that calls him out when he",
+      "start": 32.9,
+      "duration": 4.6
+    },
+    {
+      "text": "drifts from his goals. It preps his",
+      "start": 35.2,
+      "duration": 4.1
+    },
+    {
+      "text": "podcast, it helps [music] edit his",
+      "start": 37.5,
+      "duration": 4
+    },
+    {
+      "text": "videos, and it even finds stuff for him",
+      "start": 39.3,
+      "duration": 4.2
+    },
+    {
+      "text": "to do with his kids on the weekends.",
+      "start": 41.5,
+      "duration": 3.7
+    },
+    {
+      "text": "Now, if you've watched my past videos, I",
+      "start": 43.5,
+      "duration": 4
+    },
+    {
+      "text": "have built a lot of these little pieces",
+      "start": 45.2,
+      "duration": 4
+    },
+    {
+      "text": "myself, but Peter's figured out how to",
+      "start": 47.5,
+      "duration": 3.5
+    },
+    {
+      "text": "tie it all together into like one",
+      "start": 49.2,
+      "duration": 3.9
+    },
+    {
+      "text": "cohesive system. So he's going to walk",
+      "start": 51,
+      "duration": 4.1
+    },
+    {
+      "text": "me through how all of this works, and",
+      "start": 53.1,
+      "duration": 4
+    },
+    {
+      "text": "along the way, I'm going to jump in and",
+      "start": 55.1,
+      "duration": 4
+    },
+    {
+      "text": "build like simple versions of this stuff",
+      "start": 57.1,
+      "duration": 3.8
+    },
+    {
+      "text": "myself so that you could follow along",
+      "start": 59.1,
+      "duration": 3.7
+    },
+    {
+      "text": "and set it up, too. This is Show Me Your",
+      "start": 60.9,
+      "duration": 3.299
+    },
+    {
+      "text": "Workflow",
+      "start": 62.8,
+      "duration": 4.01
+    },
+    {
+      "text": "Peter Yang edition.",
+      "start": 64.199,
+      "duration": 4.401
+    },
+    {
+      "text": ">> [music]",
+      "start": 66.81,
+      "duration": 3.69
+    },
+    {
+      "text": ">> I spent like over 10 years as a product",
+      "start": 68.6,
+      "duration": 4.4
+    },
+    {
+      "text": "manager in the Bay Area, right? And most",
+      "start": 70.5,
+      "duration": 5.4
+    },
+    {
+      "text": "recently at Roblox, and I left my job in",
+      "start": 73,
+      "duration": 5
+    },
+    {
+      "text": "June to, I guess, become a creator",
+      "start": 75.9,
+      "duration": 4
+    },
+    {
+      "text": "full-time. I just realized like",
+      "start": 78,
+      "duration": 3.8
+    },
+    {
+      "text": "posting not because [laughter] because I",
+      "start": 79.9,
+      "duration": 3.4
+    },
+    {
+      "text": "I I feel like dude I I feel like at a",
+      "start": 81.8,
+      "duration": 2.8
+    },
+    {
+      "text": "traditional job you have a lot of",
+      "start": 83.3,
+      "duration": 2.6
+    },
+    {
+      "text": "meetings and there's a lot of things",
+      "start": 84.6,
+      "duration": 3.1
+    },
+    {
+      "text": "going on and and I feel like to be on",
+      "start": 85.9,
+      "duration": 3.5
+    },
+    {
+      "text": "the cutting edge of AI I need to",
+      "start": 87.7,
+      "duration": 3.7
+    },
+    {
+      "text": "actually spend time tinkering and trying",
+      "start": 89.4,
+      "duration": 3.2
+    },
+    {
+      "text": "all the latest tools and doing stuff",
+      "start": 91.4,
+      "duration": 2.7
+    },
+    {
+      "text": "myself and it's become kind of like a",
+      "start": 92.6,
+      "duration": 3.1
+    },
+    {
+      "text": "full-time job. That that's kind of why I",
+      "start": 94.1,
+      "duration": 3
+    },
+    {
+      "text": "quit. And and also financially like I",
+      "start": 95.7,
+      "duration": 3
+    },
+    {
+      "text": "was making enough from sponsorships and",
+      "start": 97.1,
+      "duration": 3.7
+    },
+    {
+      "text": "other things to support myself.",
+      "start": 98.7,
+      "duration": 4.2
+    },
+    {
+      "text": ">> No, I totally feel that. Trying to to",
+      "start": 100.8,
+      "duration": 4.5
+    },
+    {
+      "text": "keep up with it all and test the",
+      "start": 102.9,
+      "duration": 4.2
+    },
+    {
+      "text": "different things and know what's going",
+      "start": 105.3,
+      "duration": 3.1
+    },
+    {
+      "text": "on feels like a full-time job",
+      "start": 107.1,
+      "duration": 1.9
+    },
+    {
+      "text": "constantly.",
+      "start": 108.4,
+      "duration": 2.6
+    },
+    {
+      "text": ">> I think as content creators, I don't",
+      "start": 109,
+      "duration": 3.2
+    },
+    {
+      "text": "know how big your team is, but I",
+      "start": 111,
+      "duration": 3.8
+    },
+    {
+      "text": "basically am by myself and I have a",
+      "start": 112.2,
+      "duration": 4.7
+    },
+    {
+      "text": "bunch of contractors for video editing",
+      "start": 114.8,
+      "duration": 4.1
+    },
+    {
+      "text": "and thumbnails. And a lot of the work",
+      "start": 116.9,
+      "duration": 4.292
+    },
+    {
+      "text": "that we do creators or pretty much any",
+      "start": 118.9,
+      "duration": 4.792
+    },
+    {
+      "text": "job can be streamlined a lot with AI.",
+      "start": 121.192,
+      "duration": 3.8
+    },
+    {
+      "text": "Uh, the problem with AI, of course, is",
+      "start": 123.692,
+      "duration": 2.7
+    },
+    {
+      "text": "like every other week there's like a new",
+      "start": 124.992,
+      "duration": 4
+    },
+    {
+      "text": "model and a new tool coming out and you",
+      "start": 126.392,
+      "duration": 4.2
+    },
+    {
+      "text": "know, you and I as part of our job to",
+      "start": 128.992,
+      "duration": 3.2
+    },
+    {
+      "text": "cover this stuff, but for like a regular",
+      "start": 130.592,
+      "duration": 3.5
+    },
+    {
+      "text": "person, if you're constantly bouncing",
+      "start": 132.192,
+      "duration": 3.4
+    },
+    {
+      "text": "between models and tools, it's going to",
+      "start": 134.092,
+      "duration": 2.6
+    },
+    {
+      "text": "be like you're not actually building",
+      "start": 135.592,
+      "duration": 3.7
+    },
+    {
+      "text": "anything yourself that's durable, right?",
+      "start": 136.692,
+      "duration": 4
+    },
+    {
+      "text": "So that's why like when I talk to",
+      "start": 139.292,
+      "duration": 2.9
+    },
+    {
+      "text": "people, I highly recommend that they set",
+      "start": 140.692,
+      "duration": 4.1
+    },
+    {
+      "text": "up their personal AI system with like a",
+      "start": 142.192,
+      "duration": 5.1
+    },
+    {
+      "text": "bunch of skills and uh auto automations",
+      "start": 144.792,
+      "duration": 4
+    },
+    {
+      "text": "that is unique to them that actually",
+      "start": 147.292,
+      "duration": 3.8
+    },
+    {
+      "text": "helps them save time and save money that",
+      "start": 148.792,
+      "duration": 4.5
+    },
+    {
+      "text": "they can bring to any tool that they",
+      "start": 151.092,
+      "duration": 4.2
+    },
+    {
+      "text": "want. So for example, right now I'm",
+      "start": 153.292,
+      "duration": 5.2
+    },
+    {
+      "text": "using a mix of ChatGPT, Claude Code, and",
+      "start": 155.292,
+      "duration": 5.5
+    },
+    {
+      "text": "Grok Bot and all three have access to my",
+      "start": 158.492,
+      "duration": 4
+    },
+    {
+      "text": "skills and work workflows so I can kind",
+      "start": 160.792,
+      "duration": 3.6
+    },
+    {
+      "text": "of like just do work on any of them.",
+      "start": 162.492,
+      "duration": 3.7
+    },
+    {
+      "text": "Here's kind of the system that I built",
+      "start": 164.392,
+      "duration": 3.4
+    },
+    {
+      "text": "and it it looks pretty complicated, but",
+      "start": 166.192,
+      "duration": 3
+    },
+    {
+      "text": "it's actually hopefully not too",
+      "start": 167.792,
+      "duration": 1.9
+    },
+    {
+      "text": "complicated.",
+      "start": 169.192,
+      "duration": 1.8
+    },
+    {
+      "text": ">> Okay, let me break down what we're",
+      "start": 169.692,
+      "duration": 3.4
+    },
+    {
+      "text": "actually looking at here because there's",
+      "start": 170.992,
+      "duration": 4.4
+    },
+    {
+      "text": "a lot going on. So Peter uses three",
+      "start": 173.092,
+      "duration": 5.1
+    },
+    {
+      "text": "tools. He uses ChatGPT, Claude Code, and",
+      "start": 175.392,
+      "duration": 5
+    },
+    {
+      "text": "Grok Bot and all three of these can",
+      "start": 178.192,
+      "duration": 4.8
+    },
+    {
+      "text": "actually use the same set of skills. A",
+      "start": 180.392,
+      "duration": 4.5
+    },
+    {
+      "text": "skill is basically like a saved set of",
+      "start": 182.992,
+      "duration": 3.8
+    },
+    {
+      "text": "instructions for one job so he's not",
+      "start": 184.892,
+      "duration": 3.8
+    },
+    {
+      "text": "having to re-explain himself every",
+      "start": 186.792,
+      "duration": 4.3
+    },
+    {
+      "text": "single time he needs to do a task.",
+      "start": 188.692,
+      "duration": 3.6
+    },
+    {
+      "text": "Because these skills are sort of",
+      "start": 191.092,
+      "duration": 2.7
+    },
+    {
+      "text": "universal, all of these various",
+      "start": 192.292,
+      "duration": 3.6
+    },
+    {
+      "text": "harnesses like ChatGPT, Claude Code, and",
+      "start": 193.792,
+      "duration": 4.1
+    },
+    {
+      "text": "Grok Bot can actually pull the same",
+      "start": 195.892,
+      "duration": 3.5
+    },
+    {
+      "text": "skills and it doesn't really matter",
+      "start": 197.892,
+      "duration": 3.8
+    },
+    {
+      "text": "which model you're using. So at the top",
+      "start": 199.392,
+      "duration": 3.8
+    },
+    {
+      "text": "here, he's got three things that help",
+      "start": 201.692,
+      "duration": 3.6
+    },
+    {
+      "text": "him run his life and his business. A",
+      "start": 203.192,
+      "duration": 3.8
+    },
+    {
+      "text": "chief of staff that looks at everything",
+      "start": 205.292,
+      "duration": 3.4
+    },
+    {
+      "text": "coming in and tells him what to deal",
+      "start": 206.992,
+      "duration": 4
+    },
+    {
+      "text": "with today, an advisor that checks his",
+      "start": 208.692,
+      "duration": 4.3
+    },
+    {
+      "text": "decisions against his goals for the",
+      "start": 210.992,
+      "duration": 4.7
+    },
+    {
+      "text": "year, and a council which is a bunch of",
+      "start": 212.992,
+      "duration": 5.2
+    },
+    {
+      "text": "different AI perspectives. He runs his",
+      "start": 215.692,
+      "duration": 5
+    },
+    {
+      "text": "biggest decisions past. Now if you saw",
+      "start": 218.192,
+      "duration": 4.2
+    },
+    {
+      "text": "the Nate Herk episode I did a couple",
+      "start": 220.692,
+      "duration": 4.2
+    },
+    {
+      "text": "weeks back, it's kind of a similar idea",
+      "start": 222.392,
+      "duration": 3.9
+    },
+    {
+      "text": "with the council there. And then he's",
+      "start": 224.892,
+      "duration": 4
+    },
+    {
+      "text": "got his content systems here. He's got",
+      "start": 226.292,
+      "duration": 4.8
+    },
+    {
+      "text": "skills for researching podcast guests,",
+      "start": 228.892,
+      "duration": 3.5
+    },
+    {
+      "text": "building an interview guide he can",
+      "start": 231.092,
+      "duration": 3.2
+    },
+    {
+      "text": "actually send the guest, titles and",
+      "start": 232.392,
+      "duration": 4.2
+    },
+    {
+      "text": "thumbnails, video editing, intros, and",
+      "start": 234.292,
+      "duration": 4.3
+    },
+    {
+      "text": "turning one recording into a whole",
+      "start": 236.592,
+      "duration": 4.4
+    },
+    {
+      "text": "newsletter as well as social posts. Then",
+      "start": 238.592,
+      "duration": 5.002
+    },
+    {
+      "text": "there's his scheduled tasks, stuff just",
+      "start": 240.992,
+      "duration": 5.202
+    },
+    {
+      "text": "shows up in his inbox, business stats, a",
+      "start": 243.594,
+      "duration": 4.9
+    },
+    {
+      "text": "fitness check-in, even ideas for what to",
+      "start": 246.194,
+      "duration": 4.5
+    },
+    {
+      "text": "do with his family on the weekend. And",
+      "start": 248.494,
+      "duration": 4.5
+    },
+    {
+      "text": "then last, he's got his skill editor.",
+      "start": 250.694,
+      "duration": 4.8
+    },
+    {
+      "text": "It's a skill whose whole job is keeping",
+      "start": 252.994,
+      "duration": 5.1
+    },
+    {
+      "text": "his other skills clean as he keeps",
+      "start": 255.494,
+      "duration": 4
+    },
+    {
+      "text": "tweaking them. We're going to come back",
+      "start": 258.094,
+      "duration": 2.9
+    },
+    {
+      "text": "to that one because it's actually one of",
+      "start": 259.494,
+      "duration": 3.6
+    },
+    {
+      "text": "the smartest parts of this whole thing",
+      "start": 260.994,
+      "duration": 3.9
+    },
+    {
+      "text": "here. Now, I know this looks like a lot,",
+      "start": 263.094,
+      "duration": 3.8
+    },
+    {
+      "text": "but you don't need to build all of this",
+      "start": 264.894,
+      "duration": 3.9
+    },
+    {
+      "text": "at once. Start with just one recurring",
+      "start": 266.894,
+      "duration": 4
+    },
+    {
+      "text": "task that would actually save you time.",
+      "start": 268.794,
+      "duration": 5.9
+    },
+    {
+      "text": ">> How do you decide which model to use for",
+      "start": 270.894,
+      "duration": 6
+    },
+    {
+      "text": "each thing? Like have have you kind of",
+      "start": 274.694,
+      "duration": 4.6
+    },
+    {
+      "text": "figured out that like the OpenAI models",
+      "start": 276.894,
+      "duration": 3.8
+    },
+    {
+      "text": "are best at this kind of stuff, the",
+      "start": 279.294,
+      "duration": 2.6
+    },
+    {
+      "text": "Claude models are best at this kind of",
+      "start": 280.694,
+      "duration": 2.6
+    },
+    {
+      "text": "stuff, and the Grok models are best at",
+      "start": 281.894,
+      "duration": 2.6
+    },
+    {
+      "text": "this kind of stuff, or are you just",
+      "start": 283.294,
+      "duration": 3.4
+    },
+    {
+      "text": "constantly rotating them in and out",
+      "start": 284.494,
+      "duration": 3.9
+    },
+    {
+      "text": "based on new model releases and things",
+      "start": 286.694,
+      "duration": 2.1
+    },
+    {
+      "text": "like that?",
+      "start": 288.394,
+      "duration": 2.4
+    },
+    {
+      "text": ">> I am rotating it",
+      "start": 288.794,
+      "duration": 3.5
+    },
+    {
+      "text": "a lot, although I recommend most people",
+      "start": 290.794,
+      "duration": 3
+    },
+    {
+      "text": "don't do that.",
+      "start": 292.294,
+      "duration": 3
+    },
+    {
+      "text": "I actually think the harness matters",
+      "start": 293.794,
+      "duration": 3.6
+    },
+    {
+      "text": "more than the model. So on the model",
+      "start": 295.294,
+      "duration": 4.2
+    },
+    {
+      "text": "point of view, I do think Opus 5.5 is",
+      "start": 297.394,
+      "duration": 3.5
+    },
+    {
+      "text": "kind of a game changer, especially for",
+      "start": 299.494,
+      "duration": 3.2
+    },
+    {
+      "text": "like video editing and like motion",
+      "start": 300.894,
+      "duration": 3.5
+    },
+    {
+      "text": "graphics is very good at that. But I",
+      "start": 302.694,
+      "duration": 2.7
+    },
+    {
+      "text": "think the harness is more important.",
+      "start": 304.394,
+      "duration": 2.7
+    },
+    {
+      "text": "Like for example, like ChatGPT arguably",
+      "start": 305.394,
+      "duration": 3
+    },
+    {
+      "text": "doesn't have the best model right now,",
+      "start": 307.094,
+      "duration": 3.1
+    },
+    {
+      "text": "but like the browser and computer use is",
+      "start": 308.394,
+      "duration": 3.9
+    },
+    {
+      "text": "so good so that whenever I have to like",
+      "start": 310.194,
+      "duration": 3.7
+    },
+    {
+      "text": "fill a form or like do some of the",
+      "start": 312.294,
+      "duration": 3.5
+    },
+    {
+      "text": "manual browser work, I always just use",
+      "start": 313.894,
+      "duration": 4.6
+    },
+    {
+      "text": "ChatGPT to do it. And Grokbot is, in my",
+      "start": 315.794,
+      "duration": 4.7
+    },
+    {
+      "text": "opinion, by far the best personal agent",
+      "start": 318.494,
+      "duration": 3.4
+    },
+    {
+      "text": "right now. And because it's on like a",
+      "start": 320.494,
+      "duration": 2.8
+    },
+    {
+      "text": "virtual machine, pretty much all my",
+      "start": 321.894,
+      "duration": 3.8
+    },
+    {
+      "text": "scheduled tasks I I moved over to",
+      "start": 323.294,
+      "duration": 4.6
+    },
+    {
+      "text": "Grokbot because like if I have it on my",
+      "start": 325.694,
+      "duration": 3.6
+    },
+    {
+      "text": "computer like cloud code, like you know,",
+      "start": 327.894,
+      "duration": 2.6
+    },
+    {
+      "text": "if my computer's off, then it doesn't",
+      "start": 329.294,
+      "duration": 2.6
+    },
+    {
+      "text": "work anymore.",
+      "start": 330.494,
+      "duration": 3.8
+    },
+    {
+      "text": "So like Grokbot, I have all my scheduled",
+      "start": 331.894,
+      "duration": 4.5
+    },
+    {
+      "text": "tasks. It also has like X integration to",
+      "start": 334.294,
+      "duration": 3.7
+    },
+    {
+      "text": "like do research, which is great. The",
+      "start": 336.394,
+      "duration": 2.9
+    },
+    {
+      "text": "part part of the reason I use all three",
+      "start": 337.994,
+      "duration": 2.6
+    },
+    {
+      "text": "is also because like I I kind of get",
+      "start": 339.294,
+      "duration": 2.619
+    },
+    {
+      "text": "free access to all three because",
+      "start": 340.594,
+      "duration": 2
+    },
+    {
+      "text": "[laughter]",
+      "start": 341.913,
+      "duration": 1.681
+    },
+    {
+      "text": "because I'm a content creator. But like",
+      "start": 342.594,
+      "duration": 2.4
+    },
+    {
+      "text": "if if I was paying 200 bucks a month for",
+      "start": 343.594,
+      "duration": 2.7
+    },
+    {
+      "text": "this stuff, then I'll probably only pick",
+      "start": 344.994,
+      "duration": 1.8
+    },
+    {
+      "text": "pick one.",
+      "start": 346.294,
+      "duration": 2.4
+    },
+    {
+      "text": ">> Quick side note on models because I do",
+      "start": 346.794,
+      "duration": 4.1
+    },
+    {
+      "text": "get asked this stuff quite a bit. For",
+      "start": 348.694,
+      "duration": 4.8
+    },
+    {
+      "text": "me, Claude is where I do most of my",
+      "start": 350.894,
+      "duration": 4.6
+    },
+    {
+      "text": "writing. I think that so far it's kind",
+      "start": 353.494,
+      "duration": 4
+    },
+    {
+      "text": "of been the best at matching my voice",
+      "start": 355.494,
+      "duration": 4.5
+    },
+    {
+      "text": "and helping me optimize how I word",
+      "start": 357.494,
+      "duration": 4.4
+    },
+    {
+      "text": "things. So when I do write scripts for",
+      "start": 359.994,
+      "duration": 4.801
+    },
+    {
+      "text": "videos or or 'm trying to think of title",
+      "start": 361.894,
+      "duration": 5.301
+    },
+    {
+      "text": "ideas for videos or things like that,",
+      "start": 364.795,
+      "duration": 4.7
+    },
+    {
+      "text": "Claude is usually my go-to for that",
+      "start": 367.195,
+      "duration": 4.9
+    },
+    {
+      "text": "stuff. Codex and the ChatGPT models are",
+      "start": 369.495,
+      "duration": 5.1
+    },
+    {
+      "text": "the models that I still use mostly for",
+      "start": 372.095,
+      "duration": 5.3
+    },
+    {
+      "text": "my coding projects. I'm also personally",
+      "start": 374.595,
+      "duration": 5.7
+    },
+    {
+      "text": "using dot a lot from OpenAI as like my",
+      "start": 377.395,
+      "duration": 5.6
+    },
+    {
+      "text": "main agent or assistant kind of thing.",
+      "start": 380.295,
+      "duration": 4.6
+    },
+    {
+      "text": "But if I'm being honest, I haven't",
+      "start": 382.995,
+      "duration": 3.3
+    },
+    {
+      "text": "really been using it as much as I",
+      "start": 384.895,
+      "duration": 2.8
+    },
+    {
+      "text": "thought I would when they first",
+      "start": 386.295,
+      "duration": 3.2
+    },
+    {
+      "text": "announced it. Pretty much everything in",
+      "start": 387.695,
+      "duration": 3.3
+    },
+    {
+      "text": "this video is going to work with",
+      "start": 389.495,
+      "duration": 3.9
+    },
+    {
+      "text": "whatever model you choose to use. So",
+      "start": 390.995,
+      "duration": 3.6
+    },
+    {
+      "text": "let's go ahead and start with the first",
+      "start": 393.395,
+      "duration": 3.3
+    },
+    {
+      "text": "thing he showed me, the chief of staff.",
+      "start": 394.595,
+      "duration": 3.8
+    },
+    {
+      "text": ">> 7:00 a.m. and 4:00 p.m. it gives me like",
+      "start": 396.695,
+      "duration": 3
+    },
+    {
+      "text": "a list of things to take care of. Here's",
+      "start": 398.395,
+      "duration": 4
+    },
+    {
+      "text": "like an example list. Send Zoe at 4:00",
+      "start": 399.695,
+      "duration": 5.6
+    },
+    {
+      "text": "p.m. invite, reply to Mercury on like",
+      "start": 402.395,
+      "duration": 4.3
+    },
+    {
+      "text": "Mercury's a sponsor, so reply with a",
+      "start": 405.295,
+      "duration": 4.3
+    },
+    {
+      "text": "brief, pick a date for the Maven granola",
+      "start": 406.695,
+      "duration": 4.4
+    },
+    {
+      "text": "session. And because it sends me this",
+      "start": 409.595,
+      "duration": 3
+    },
+    {
+      "text": "list and it also links to the email",
+      "start": 411.095,
+      "duration": 3.4
+    },
+    {
+      "text": "threads, instead of having to like go",
+      "start": 412.595,
+      "duration": 3.4
+    },
+    {
+      "text": "into here manually each one and try to",
+      "start": 414.495,
+      "duration": 3.2
+    },
+    {
+      "text": "like reply manually, I basically just",
+      "start": 415.995,
+      "duration": 3.4
+    },
+    {
+      "text": "reply like this. One, go set up the",
+      "start": 417.695,
+      "duration": 3.8
+    },
+    {
+      "text": "invite with Zoe. Two, can you draft the",
+      "start": 419.395,
+      "duration": 3.9
+    },
+    {
+      "text": "email from the review? Three, let me",
+      "start": 421.495,
+      "duration": 3.6
+    },
+    {
+      "text": "handle this manually. And four, can you",
+      "start": 423.295,
+      "duration": 3.9
+    },
+    {
+      "text": "do the research, right? So for example,",
+      "start": 425.095,
+      "duration": 3.4
+    },
+    {
+      "text": "can you draft the email from the review?",
+      "start": 427.195,
+      "duration": 4.4
+    },
+    {
+      "text": "And And like I almost never just let it",
+      "start": 428.495,
+      "duration": 4.6
+    },
+    {
+      "text": "send emails by itself. I always have to",
+      "start": 431.595,
+      "duration": 3.6
+    },
+    {
+      "text": "review the email but the fact that it it",
+      "start": 433.095,
+      "duration": 3.4
+    },
+    {
+      "text": "creates this draft means I can just",
+      "start": 435.195,
+      "duration": 2.6
+    },
+    {
+      "text": "change some stuff, like change the date",
+      "start": 436.495,
+      "duration": 3.6
+    },
+    {
+      "text": "or something, and then hit send. And",
+      "start": 437.795,
+      "duration": 3.9
+    },
+    {
+      "text": "then it's like way faster for me to do",
+      "start": 440.095,
+      "duration": 3.2
+    },
+    {
+      "text": "the stuff than to try to draft the stuff",
+      "start": 441.695,
+      "duration": 2.5
+    },
+    {
+      "text": "from scratch myself.",
+      "start": 443.295,
+      "duration": 1.9
+    },
+    {
+      "text": ">> Yeah, and you don't even need to get",
+      "start": 444.195,
+      "duration": 3.5
+    },
+    {
+      "text": "into like Gmail or anything at all. Like",
+      "start": 445.195,
+      "duration": 4.5
+    },
+    {
+      "text": "it'll just You can write the email, edit",
+      "start": 447.695,
+      "duration": 4.1
+    },
+    {
+      "text": "the email, and hit send all from within",
+      "start": 449.695,
+      "duration": 2.8
+    },
+    {
+      "text": "Claude, it looks like.",
+      "start": 451.795,
+      "duration": 2.9
+    },
+    {
+      "text": ">> Yeah, like I I I think basically like I",
+      "start": 452.495,
+      "duration": 3.8
+    },
+    {
+      "text": "almost feel like this Claude code",
+      "start": 454.695,
+      "duration": 3.3
+    },
+    {
+      "text": "interface or like ChatGPT is like the",
+      "start": 456.295,
+      "duration": 3.4
+    },
+    {
+      "text": "new browser. Like instead of using the",
+      "start": 457.995,
+      "duration": 3.5
+    },
+    {
+      "text": "browser, I I I can just use this thing",
+      "start": 459.695,
+      "duration": 3.3
+    },
+    {
+      "text": "to use the browser. So",
+      "start": 461.495,
+      "duration": 3
+    },
+    {
+      "text": "So the browser almost becomes like a",
+      "start": 462.995,
+      "duration": 3.1
+    },
+    {
+      "text": "middle layer that I don't really use",
+      "start": 464.495,
+      "duration": 1.9
+    },
+    {
+      "text": "anymore.",
+      "start": 466.095,
+      "duration": 1.5
+    },
+    {
+      "text": ">> Yeah, it's almost like the like, you",
+      "start": 466.395,
+      "duration": 2.5
+    },
+    {
+      "text": "know, even a higher level, almost like",
+      "start": 467.595,
+      "duration": 2.7
+    },
+    {
+      "text": "the new operating system, right? Because",
+      "start": 468.895,
+      "duration": 2.9
+    },
+    {
+      "text": "it's going and running other apps for",
+      "start": 470.295,
+      "duration": 2.9
+    },
+    {
+      "text": "you. It's going and running other, you",
+      "start": 471.795,
+      "duration": 3.3
+    },
+    {
+      "text": "know, sending emails for you. It It will",
+      "start": 473.195,
+      "duration": 3.9
+    },
+    {
+      "text": "actually go into a browser and browse",
+      "start": 475.095,
+      "duration": 3
+    },
+    {
+      "text": "for you if you want it to.",
+      "start": 477.095,
+      "duration": 2.6
+    },
+    {
+      "text": ">> Exactly. The other thing that I have is",
+      "start": 478.095,
+      "duration": 3.4
+    },
+    {
+      "text": "like I have my little advisor skill. So",
+      "start": 479.695,
+      "duration": 2.7
+    },
+    {
+      "text": "here I'm telling you to give me some",
+      "start": 481.495,
+      "duration": 2.5
+    },
+    {
+      "text": "advice without revealing any personal",
+      "start": 482.395,
+      "duration": 2.8
+    },
+    {
+      "text": "information because we're doing this",
+      "start": 483.995,
+      "duration": 2.9
+    },
+    {
+      "text": "like video. One thing about the advisor",
+      "start": 485.195,
+      "duration": 2.402
+    },
+    {
+      "text": "skill is like",
+      "start": 486.895,
+      "duration": 2.202
+    },
+    {
+      "text": ">> the LMs are already good at getting",
+      "start": 487.597,
+      "duration": 3.6
+    },
+    {
+      "text": "context, but if if you just if you just",
+      "start": 489.097,
+      "duration": 4
+    },
+    {
+      "text": "tell you to look at your memory and look",
+      "start": 491.197,
+      "duration": 3.3
+    },
+    {
+      "text": "at all your documents, it's just like",
+      "start": 493.097,
+      "duration": 2.5
+    },
+    {
+      "text": "it's like too much, too much crap. It's",
+      "start": 494.497,
+      "duration": 3.3
+    },
+    {
+      "text": "too much crap. So what I do is I have a",
+      "start": 495.597,
+      "duration": 3.6
+    },
+    {
+      "text": "Google Doc that has basically like a",
+      "start": 497.797,
+      "duration": 3.4
+    },
+    {
+      "text": "single page with my overall plan.",
+      "start": 499.197,
+      "duration": 4.2
+    },
+    {
+      "text": ">> It's got what he wants this year, what",
+      "start": 501.197,
+      "duration": 4.4
+    },
+    {
+      "text": "gives him energy, what drains him, and",
+      "start": 503.397,
+      "duration": 3.9
+    },
+    {
+      "text": "it's not just business. He also puts",
+      "start": 505.597,
+      "duration": 3.3
+    },
+    {
+      "text": "family stuff on there as well. That",
+      "start": 507.297,
+      "duration": 3.2
+    },
+    {
+      "text": "gives his advisor something to measure",
+      "start": 508.897,
+      "duration": 3.3
+    },
+    {
+      "text": "against. So when an opportunity comes",
+      "start": 510.497,
+      "duration": 4.5
+    },
+    {
+      "text": "in, it can say, yeah, that fits or hey,",
+      "start": 512.197,
+      "duration": 4.6
+    },
+    {
+      "text": "you said you didn't want to do that this",
+      "start": 514.997,
+      "duration": 3.4
+    },
+    {
+      "text": "year. So let me show you a simple",
+      "start": 516.797,
+      "duration": 3.7
+    },
+    {
+      "text": "one-page version that I created and then",
+      "start": 518.397,
+      "duration": 3.8
+    },
+    {
+      "text": "I'll show you how I turn it into a",
+      "start": 520.497,
+      "duration": 4.6
+    },
+    {
+      "text": "reusable skill. So it's a very simple",
+      "start": 522.197,
+      "duration": 5.1
+    },
+    {
+      "text": "doc. It's just a few sections with my",
+      "start": 525.097,
+      "duration": 4.8
+    },
+    {
+      "text": "top goals, what I'm not doing this year,",
+      "start": 527.297,
+      "duration": 4.8
+    },
+    {
+      "text": "what gives me energy, what drains me,",
+      "start": 529.897,
+      "duration": 3.4
+    },
+    {
+      "text": "and the family stuff that's",
+      "start": 532.097,
+      "duration": 3.4
+    },
+    {
+      "text": "non-negotiable. Now I could probably add",
+      "start": 533.297,
+      "duration": 4.8
+    },
+    {
+      "text": "more depth to this and I likely will",
+      "start": 535.497,
+      "duration": 4.4
+    },
+    {
+      "text": "come back and add more to it, but this",
+      "start": 538.097,
+      "duration": 5
+    },
+    {
+      "text": "is my example with actual realistic",
+      "start": 539.897,
+      "duration": 6
+    },
+    {
+      "text": "details around my own business. Now one",
+      "start": 543.097,
+      "duration": 4.3
+    },
+    {
+      "text": "of the rules that Peter himself is",
+      "start": 545.897,
+      "duration": 3.6
+    },
+    {
+      "text": "really strict about is that I write this",
+      "start": 547.397,
+      "duration": 4.9
+    },
+    {
+      "text": "or he writes this, not the AI. He calls",
+      "start": 549.497,
+      "duration": 5.2
+    },
+    {
+      "text": "that his slop-free zone. In fact, I put",
+      "start": 552.297,
+      "duration": 4.5
+    },
+    {
+      "text": "this right at the top of the doc. I only",
+      "start": 554.697,
+      "duration": 4.5
+    },
+    {
+      "text": "edit this doc. AI can suggest changes,",
+      "start": 556.797,
+      "duration": 4.3
+    },
+    {
+      "text": "never make them. I also added a section",
+      "start": 559.197,
+      "duration": 3.4
+    },
+    {
+      "text": "down here for how I want the advice,",
+      "start": 561.097,
+      "duration": 3.2
+    },
+    {
+      "text": "basically telling it, don't sugarcoat",
+      "start": 562.597,
+      "duration": 3.3
+    },
+    {
+      "text": "things. Tell me what I need to hear, not",
+      "start": 564.297,
+      "duration": 3.6
+    },
+    {
+      "text": "what I want to hear. I'll grab the URL",
+      "start": 565.897,
+      "duration": 4.4
+    },
+    {
+      "text": "here, copy it, jump into Claude, and",
+      "start": 567.897,
+      "duration": 4.9
+    },
+    {
+      "text": "assuming you've got your Google Drive",
+      "start": 570.297,
+      "duration": 5
+    },
+    {
+      "text": "connector and your Google Docs connector",
+      "start": 572.797,
+      "duration": 4.3
+    },
+    {
+      "text": "turned on, it should be able to read",
+      "start": 575.297,
+      "duration": 3.1
+    },
+    {
+      "text": "that. So I'm just going to give it that",
+      "start": 577.097,
+      "duration": 3.4
+    },
+    {
+      "text": "link real quick. Feel free to pause and",
+      "start": 578.397,
+      "duration": 5.5
+    },
+    {
+      "text": "see my exact prompt here. It took maybe",
+      "start": 580.497,
+      "duration": 5.7
+    },
+    {
+      "text": "30 seconds to do this, but we have a",
+      "start": 583.897,
+      "duration": 5
+    },
+    {
+      "text": "skill here. And because it also is",
+      "start": 586.197,
+      "duration": 4.5
+    },
+    {
+      "text": "connected to my YouTube data, in my",
+      "start": 588.897,
+      "duration": 3.9
+    },
+    {
+      "text": "case, it will also look at that to help",
+      "start": 590.697,
+      "duration": 3.8
+    },
+    {
+      "text": "it out. So let's go ahead and save this",
+      "start": 592.797,
+      "duration": 3.7
+    },
+    {
+      "text": "skill here. Use my advisor skill. I've",
+      "start": 594.497,
+      "duration": 3.3
+    },
+    {
+      "text": "been asked to speak at a conference in",
+      "start": 596.497,
+      "duration": 3.3
+    },
+    {
+      "text": "March, two days of travel. Should I do",
+      "start": 597.797,
+      "duration": 3.3
+    },
+    {
+      "text": "it? And here's the response. It took",
+      "start": 599.797,
+      "duration": 2.6
+    },
+    {
+      "text": "about a minute, but it 's definitely",
+      "start": 601.097,
+      "duration": 2.9
+    },
+    {
+      "text": "pulling from the doc. So short answer,",
+      "start": 602.397,
+      "duration": 2.5
+    },
+    {
+      "text": "no, unless replace this human X. You",
+      "start": 603.997,
+      "duration": 1.7
+    },
+    {
+      "text": "already have human X in Vegas blocked",
+      "start": 604.897,
+      "duration": 1.7
+    },
+    {
+      "text": "for March 7 through 10. A second March",
+      "start": 605.697,
+      "duration": 2.1
+    },
+    {
+      "text": "trip goes over your one trip per month",
+      "start": 606.597,
+      "duration": 2
+    },
+    {
+      "text": "limit. Speaking also means filling a",
+      "start": 607.797,
+      "duration": 1.7
+    },
+    {
+      "text": "talk and your plan lists keynotes is",
+      "start": 608.597,
+      "duration": 2.101
+    },
+    {
+      "text": "something that trains you. So it's very",
+      "start": 609.497,
+      "duration": 2.601
+    },
+    {
+      "text": "clear that it's not just pulling in",
+      "start": 610.698,
+      "duration": 3.8
+    },
+    {
+      "text": "generic advice. But like I said, this is",
+      "start": 612.098,
+      "duration": 4.2
+    },
+    {
+      "text": "a starting point. Build something out,",
+      "start": 614.498,
+      "duration": 3.8
+    },
+    {
+      "text": "see what it gets wrong, and then tighten",
+      "start": 616.298,
+      "duration": 2.4
+    },
+    {
+      "text": "it up.",
+      "start": 618.298,
+      "duration": 1.9
+    },
+    {
+      "text": ">> The advisor especially is like whenever",
+      "start": 618.698,
+      "duration": 2.5
+    },
+    {
+      "text": "I'm frustrated with something or like",
+      "start": 620.198,
+      "duration": 2
+    },
+    {
+      "text": "confused about something, I kind of",
+      "start": 621.198,
+      "duration": 3.1
+    },
+    {
+      "text": "check it for advice and be a sounding",
+      "start": 622.198,
+      "duration": 4.6
+    },
+    {
+      "text": "board. And it's kind of available 24/7.",
+      "start": 624.298,
+      "duration": 4.2
+    },
+    {
+      "text": "So I think it's like I'm I'm not sure",
+      "start": 626.798,
+      "duration": 3.7
+    },
+    {
+      "text": "how healthy it is, but it it definitely",
+      "start": 628.498,
+      "duration": 3
+    },
+    {
+      "text": "gives me pretty good advice.",
+      "start": 630.498,
+      "duration": 3.6
+    },
+    {
+      "text": ">> So these two sound similar, but they do",
+      "start": 631.498,
+      "duration": 4.4
+    },
+    {
+      "text": "totally different jobs. The chief of",
+      "start": 634.098,
+      "duration": 4.1
+    },
+    {
+      "text": "staff is about like right now, what",
+      "start": 635.898,
+      "duration": 4.8
+    },
+    {
+      "text": "needs my attention today. The advisor is",
+      "start": 638.198,
+      "duration": 5.5
+    },
+    {
+      "text": "more about direction. Like am I actually",
+      "start": 640.698,
+      "duration": 5.1
+    },
+    {
+      "text": "headed where I said I want to go? So",
+      "start": 643.698,
+      "duration": 3.6
+    },
+    {
+      "text": "that's why they run on different",
+      "start": 645.798,
+      "duration": 3.6
+    },
+    {
+      "text": "schedules. The chief of staff runs every",
+      "start": 647.298,
+      "duration": 4.7
+    },
+    {
+      "text": "single day. Peter only runs the advisor",
+      "start": 649.398,
+      "duration": 4.4
+    },
+    {
+      "text": "once a month. He says anything more than",
+      "start": 651.998,
+      "duration": 3.7
+    },
+    {
+      "text": "that for the long-term stuff is honestly",
+      "start": 653.798,
+      "duration": 3.7
+    },
+    {
+      "text": "just going to be too much. Now using",
+      "start": 655.698,
+      "duration": 3.8
+    },
+    {
+      "text": "Peter's outline, I'll build a basic",
+      "start": 657.498,
+      "duration": 3.9
+    },
+    {
+      "text": "version that you can adapt. So come over",
+      "start": 659.498,
+      "duration": 3.7
+    },
+    {
+      "text": "here to scheduled inside of Claude,",
+      "start": 661.398,
+      "duration": 3.6
+    },
+    {
+      "text": "click plus, and I'm going to set it up",
+      "start": 663.198,
+      "duration": 3.8
+    },
+    {
+      "text": "manually. And then for our prompt,",
+      "start": 664.998,
+      "duration": 2.7
+    },
+    {
+      "text": "you're my chief of staff. Look at my",
+      "start": 666.998,
+      "duration": 1.4
+    },
+    {
+      "text": "email from the last 24 hours, my",
+      "start": 667.698,
+      "duration": 1.6
+    },
+    {
+      "text": "calendar for today and tomorrow, and my",
+      "start": 668.398,
+      "duration": 1.7
+    },
+    {
+      "text": "Slack. Give me a number list of what",
+      "start": 669.298,
+      "duration": 1.8
+    },
+    {
+      "text": "needs my attention, most important",
+      "start": 670.098,
+      "duration": 2.1
+    },
+    {
+      "text": "first. For each item, one line on what",
+      "start": 671.098,
+      "duration": 2
+    },
+    {
+      "text": "it is, a link to it, and your suggested",
+      "start": 672.198,
+      "duration": 1.9
+    },
+    {
+      "text": "next step. Reply, schedule, delegate,",
+      "start": 673.098,
+      "duration": 2
+    },
+    {
+      "text": "ignore, skip newsletters, promos, and",
+      "start": 674.098,
+      "duration": 1.7
+    },
+    {
+      "text": "anything that doesn't meet me. When I",
+      "start": 675.098,
+      "duration": 1.8
+    },
+    {
+      "text": "reply with numbers, do what I say for",
+      "start": 675.798,
+      "duration": 2.1
+    },
+    {
+      "text": "each one. Draft emails but never send",
+      "start": 676.898,
+      "duration": 2.8
+    },
+    {
+      "text": "them without me. Now we can select the",
+      "start": 677.898,
+      "duration": 4
+    },
+    {
+      "text": "model. I want it to be on auto where it",
+      "start": 679.698,
+      "duration": 4.8
+    },
+    {
+      "text": "will just run without asking. For model,",
+      "start": 681.898,
+      "duration": 3.8
+    },
+    {
+      "text": "pick the model you want to be your",
+      "start": 684.498,
+      "duration": 4.1
+    },
+    {
+      "text": "default. I'll set mine to Opus 5.5. And",
+      "start": 685.698,
+      "duration": 4.5
+    },
+    {
+      "text": "let's say we want it to send every",
+      "start": 688.598,
+      "duration": 4.4
+    },
+    {
+      "text": "morning at 8:30 a.m. to set us up for",
+      "start": 690.198,
+      "duration": 4.3
+    },
+    {
+      "text": "the day. And let's just do it on",
+      "start": 692.998,
+      "duration": 3.7
+    },
+    {
+      "text": "weekdays so it doesn't send anything on",
+      "start": 694.498,
+      "duration": 4
+    },
+    {
+      "text": "weekends. And then under advanced",
+      "start": 696.698,
+      "duration": 3.6
+    },
+    {
+      "text": "settings here, we want require this",
+      "start": 698.498,
+      "duration": 3.5
+    },
+    {
+      "text": "computer off so it will actually run in",
+      "start": 700.298,
+      "duration": 3.1
+    },
+    {
+      "text": "the cloud. And then we want to go to",
+      "start": 701.998,
+      "duration": 3.3
+    },
+    {
+      "text": "connectors and make sure that the",
+      "start": 703.398,
+      "duration": 4.2
+    },
+    {
+      "text": "connectors we want to have access to are",
+      "start": 705.298,
+      "duration": 4.2
+    },
+    {
+      "text": "turned on. You can also turn on",
+      "start": 707.598,
+      "duration": 3.5
+    },
+    {
+      "text": "notifications so it sends you a push",
+      "start": 709.498,
+      "duration": 4.2
+    },
+    {
+      "text": "notification, email, Slack message, etc.",
+      "start": 711.098,
+      "duration": 3.5
+    },
+    {
+      "text": "But I'll just leave it on push",
+      "start": 713.698,
+      "duration": 3.1
+    },
+    {
+      "text": "notifications for now. Now when I create",
+      "start": 714.598,
+      "duration": 4.3
+    },
+    {
+      "text": "this, my chief of staff is going to run",
+      "start": 716.798,
+      "duration": 4
+    },
+    {
+      "text": "every single morning. Another thing we",
+      "start": 718.898,
+      "duration": 4
+    },
+    {
+      "text": "can add to the prompt if we want is",
+      "start": 720.798,
+      "duration": 4
+    },
+    {
+      "text": "let's go ahead and edit this that Peter",
+      "start": 722.898,
+      "duration": 3.7
+    },
+    {
+      "text": "suggested. Review our chats, my",
+      "start": 724.798,
+      "duration": 3.2
+    },
+    {
+      "text": "connected sources, and your memory and",
+      "start": 726.598,
+      "duration": 3
+    },
+    {
+      "text": "tell me something special or unique you",
+      "start": 727.998,
+      "duration": 3.3
+    },
+    {
+      "text": "notice about me that you think I haven't",
+      "start": 729.598,
+      "duration": 3.6
+    },
+    {
+      "text": "realized about myself yet. Be honest,",
+      "start": 731.298,
+      "duration": 3.401
+    },
+    {
+      "text": "you don't have to be positive. You can",
+      "start": 733.198,
+      "duration": 2.801
+    },
+    {
+      "text": "have it give you something like that",
+      "start": 734.699,
+      "duration": 3.8
+    },
+    {
+      "text": "every morning along with everything else",
+      "start": 735.999,
+      "duration": 4.3
+    },
+    {
+      "text": "it delivers. And we can see it give us a",
+      "start": 738.499,
+      "duration": 3.6
+    },
+    {
+      "text": "prioritized list. Now, I'm going to have",
+      "start": 740.299,
+      "duration": 3.4
+    },
+    {
+      "text": "to blur quite a bit of this [laughter]",
+      "start": 742.099,
+      "duration": 3.8
+    },
+    {
+      "text": "cuz it is actually pulling from my email",
+      "start": 743.699,
+      "duration": 4
+    },
+    {
+      "text": "and Slack and everything else about",
+      "start": 745.899,
+      "duration": 3.4
+    },
+    {
+      "text": "different deals and things I'm working",
+      "start": 747.699,
+      "duration": 3.9
+    },
+    {
+      "text": "on, but it did give us a numbered list",
+      "start": 749.299,
+      "duration": 4.6
+    },
+    {
+      "text": "of everything I need to deal with today",
+      "start": 751.599,
+      "duration": 5.8
+    },
+    {
+      "text": "as well as prioritizing most important",
+      "start": 753.899,
+      "duration": 5.7
+    },
+    {
+      "text": "towards the top and it gives me action",
+      "start": 757.399,
+      "duration": 4.3
+    },
+    {
+      "text": "items that I can do. Down at the bottom,",
+      "start": 759.599,
+      "duration": 4.1
+    },
+    {
+      "text": "it gave us our something I noticed about",
+      "start": 761.699,
+      "duration": 4.7
+    },
+    {
+      "text": "you response, which is also a bit too",
+      "start": 763.699,
+      "duration": 4.624
+    },
+    {
+      "text": "personal and I'll have to blur out.",
+      "start": 766.399,
+      "duration": 3.2
+    },
+    {
+      "text": "[laughter] One thing that people",
+      "start": 768.323,
+      "duration": 4.376
+    },
+    {
+      "text": "probably overindex on is how in depth",
+      "start": 769.599,
+      "duration": 5.3
+    },
+    {
+      "text": "the initial prompt needs to be because",
+      "start": 772.699,
+      "duration": 4
+    },
+    {
+      "text": "it it's something that I feel like you",
+      "start": 774.899,
+      "duration": 3.6
+    },
+    {
+      "text": "tend to build out over time, right? Like",
+      "start": 776.699,
+      "duration": 3.1
+    },
+    {
+      "text": "I find this a lot with skills",
+      "start": 778.499,
+      "duration": 3.1
+    },
+    {
+      "text": "specifically. I'll have it go and build",
+      "start": 779.799,
+      "duration": 4.8
+    },
+    {
+      "text": "me a skill to do one thing and then, you",
+      "start": 781.599,
+      "duration": 4.9
+    },
+    {
+      "text": "know, I'll notice some flaws in its",
+      "start": 784.599,
+      "duration": 4.1
+    },
+    {
+      "text": "response. I'll tell it to do this",
+      "start": 786.499,
+      "duration": 4.1
+    },
+    {
+      "text": "differently next time and then update",
+      "start": 788.699,
+      "duration": 4.5
+    },
+    {
+      "text": "your skill so all future responses have",
+      "start": 790.599,
+      "duration": 4.1
+    },
+    {
+      "text": "this new information in it and you kind",
+      "start": 793.199,
+      "duration": 4.4
+    },
+    {
+      "text": "of like iteratively improve that skill",
+      "start": 794.699,
+      "duration": 3.7
+    },
+    {
+      "text": "over time.",
+      "start": 797.599,
+      "duration": 2.4
+    },
+    {
+      "text": ">> Yeah, exactly. You can improve it over",
+      "start": 798.399,
+      "duration": 3.3
+    },
+    {
+      "text": "time. And you know, like this prompt",
+      "start": 799.999,
+      "duration": 2.6
+    },
+    {
+      "text": "like",
+      "start": 801.699,
+      "duration": 2.4
+    },
+    {
+      "text": "this longer prompt here, I did not",
+      "start": 802.599,
+      "duration": 4.1
+    },
+    {
+      "text": "handwrite any of this stuff. Like",
+      "start": 804.099,
+      "duration": 4.4
+    },
+    {
+      "text": "I just use my skill editor skill and got",
+      "start": 806.699,
+      "duration": 3.3
+    },
+    {
+      "text": "the AI to make updates. I actually have",
+      "start": 808.499,
+      "duration": 2.6
+    },
+    {
+      "text": "a really good tip. I have all these like",
+      "start": 809.999,
+      "duration": 3
+    },
+    {
+      "text": "podcast threads here, right? Where where",
+      "start": 811.099,
+      "duration": 4.1
+    },
+    {
+      "text": "I try to get AI to draft a newsletter",
+      "start": 812.999,
+      "duration": 4.3
+    },
+    {
+      "text": "post or make updates and I'll tell you,",
+      "start": 815.199,
+      "duration": 3.4
+    },
+    {
+      "text": "dude, like I I've been improving these",
+      "start": 817.299,
+      "duration": 3
+    },
+    {
+      "text": "skills for a long time. It never gets a",
+      "start": 818.599,
+      "duration": 3.3
+    },
+    {
+      "text": "perfect in one one shot. Like I always",
+      "start": 820.299,
+      "duration": 3.3
+    },
+    {
+      "text": "have to go back and forth with it, give",
+      "start": 821.899,
+      "duration": 4
+    },
+    {
+      "text": "it feedback and make it better.",
+      "start": 823.599,
+      "duration": 4
+    },
+    {
+      "text": "And I used to do what you just said,",
+      "start": 825.899,
+      "duration": 3.7
+    },
+    {
+      "text": "which is like after every",
+      "start": 827.599,
+      "duration": 3.9
+    },
+    {
+      "text": "you know, loop, I'm like, hey, based on",
+      "start": 829.599,
+      "duration": 4.4
+    },
+    {
+      "text": "this conversation, go update my podcast",
+      "start": 831.499,
+      "duration": 4.6
+    },
+    {
+      "text": "skills and do better next time, right?",
+      "start": 833.999,
+      "duration": 2.8
+    },
+    {
+      "text": ">> Right.",
+      "start": 836.099,
+      "duration": 2.2
+    },
+    {
+      "text": ">> So so I I I I think that's definitely",
+      "start": 836.799,
+      "duration": 3
+    },
+    {
+      "text": "better than not doing that, but like the",
+      "start": 838.299,
+      "duration": 2.9
+    },
+    {
+      "text": "problem with that is like it tends to",
+      "start": 839.799,
+      "duration": 3.7
+    },
+    {
+      "text": "like overfit into whatever your current",
+      "start": 841.199,
+      "duration": 4.1
+    },
+    {
+      "text": "conversation is. So what what I",
+      "start": 843.499,
+      "duration": 3.5
+    },
+    {
+      "text": "recommend doing instead is like you just",
+      "start": 845.299,
+      "duration": 3.1
+    },
+    {
+      "text": "make like a new thread and be like, hey,",
+      "start": 846.999,
+      "duration": 3.6
+    },
+    {
+      "text": "can you look at all my podcast threads",
+      "start": 848.399,
+      "duration": 3.3
+    },
+    {
+      "text": "and you know, when I've been using all",
+      "start": 850.599,
+      "duration": 2.4
+    },
+    {
+      "text": "the various skills and just look through",
+      "start": 851.699,
+      "duration": 3.1
+    },
+    {
+      "text": "everything uh say over the past three",
+      "start": 852.999,
+      "duration": 2.702
+    },
+    {
+      "text": "weeks",
+      "start": 854.799,
+      "duration": 3.002
+    },
+    {
+      "text": "and then uh suggest ways to improve the",
+      "start": 855.701,
+      "duration": 3.9
+    },
+    {
+      "text": "skills. And and then I use my little",
+      "start": 857.801,
+      "duration": 3.2
+    },
+    {
+      "text": "skill editor skill to make sure that,",
+      "start": 859.601,
+      "duration": 2.9
+    },
+    {
+      "text": "you know, it keeps things simple. These",
+      "start": 861.001,
+      "duration": 3.5
+    },
+    {
+      "text": "things have like perfect mem memory of",
+      "start": 862.501,
+      "duration": 3.7
+    },
+    {
+      "text": "uh everything that you talked about. So",
+      "start": 864.501,
+      "duration": 3
+    },
+    {
+      "text": "it's going to look through hopefully",
+      "start": 866.201,
+      "duration": 2.6
+    },
+    {
+      "text": "hopefully if it does it well, it's going",
+      "start": 867.501,
+      "duration": 3
+    },
+    {
+      "text": "to look through all these threads",
+      "start": 868.801,
+      "duration": 3.5
+    },
+    {
+      "text": "and then find some common patterns so",
+      "start": 870.501,
+      "duration": 3.7
+    },
+    {
+      "text": "that it doesn't overfit to one thing.",
+      "start": 872.301,
+      "duration": 4.5
+    },
+    {
+      "text": ">> So what's a skill editor? It's a skill",
+      "start": 874.201,
+      "duration": 5.3
+    },
+    {
+      "text": "whose job is maintaining your other",
+      "start": 876.801,
+      "duration": 4.3
+    },
+    {
+      "text": "skills. And here's why you need one.",
+      "start": 879.501,
+      "duration": 3.8
+    },
+    {
+      "text": "Every time the AI gets something wrong,",
+      "start": 881.101,
+      "duration": 4.3
+    },
+    {
+      "text": "it's really tempting to go update the",
+      "start": 883.301,
+      "duration": 4.8
+    },
+    {
+      "text": "skill so that you don't do that again. I",
+      "start": 885.401,
+      "duration": 4.4
+    },
+    {
+      "text": "personally do that all the time. But",
+      "start": 888.101,
+      "duration": 3.7
+    },
+    {
+      "text": "Peter's point is if you do that after",
+      "start": 889.801,
+      "duration": 4.1
+    },
+    {
+      "text": "every single conversation, you end up",
+      "start": 891.801,
+      "duration": 4.6
+    },
+    {
+      "text": "with a skill full of like random one-off",
+      "start": 893.901,
+      "duration": 5.1
+    },
+    {
+      "text": "rules. So his tip is to look at a bunch",
+      "start": 896.401,
+      "duration": 4.6
+    },
+    {
+      "text": "of recent conversations together. Then",
+      "start": 899.001,
+      "duration": 4.1
+    },
+    {
+      "text": "the AI could spot what you keep",
+      "start": 901.001,
+      "duration": 4.2
+    },
+    {
+      "text": "correcting over and over instead of",
+      "start": 903.101,
+      "duration": 4.8
+    },
+    {
+      "text": "overreacting to one random mistake. So",
+      "start": 905.201,
+      "duration": 4.9
+    },
+    {
+      "text": "for example, here's my short form video",
+      "start": 907.901,
+      "duration": 4.6
+    },
+    {
+      "text": "creator. Let's follow Peter's suggestion",
+      "start": 910.101,
+      "duration": 4
+    },
+    {
+      "text": "and say look at all the scripting and",
+      "start": 912.501,
+      "duration": 3.5
+    },
+    {
+      "text": "editing feedback I've given across all",
+      "start": 914.101,
+      "duration": 3.9
+    },
+    {
+      "text": "of the recent shorts we've done. Find",
+      "start": 916.001,
+      "duration": 3.6
+    },
+    {
+      "text": "feedback or items that I tend to repeat",
+      "start": 918.001,
+      "duration": 4.6
+    },
+    {
+      "text": "often that could be added to our skills.",
+      "start": 919.601,
+      "duration": 4.8
+    },
+    {
+      "text": "And here's the response. I went through",
+      "start": 922.601,
+      "duration": 3.7
+    },
+    {
+      "text": "every round on your computer, 13 rounds",
+      "start": 924.401,
+      "duration": 4.3
+    },
+    {
+      "text": "across nine edits. So the B-roll doesn't",
+      "start": 926.301,
+      "duration": 4
+    },
+    {
+      "text": "show what you're saying or shows it at",
+      "start": 928.701,
+      "duration": 3.9
+    },
+    {
+      "text": "the wrong moment, framing and zoom,",
+      "start": 930.301,
+      "duration": 4.3
+    },
+    {
+      "text": "white text that repeats the subtitles or",
+      "start": 932.601,
+      "duration": 3.7
+    },
+    {
+      "text": "covers the B-roll, sound effects and",
+      "start": 934.601,
+      "duration": 3.6
+    },
+    {
+      "text": "number animations out of sync. And now",
+      "start": 936.301,
+      "duration": 3.4
+    },
+    {
+      "text": "we can go through and look at these",
+      "start": 938.201,
+      "duration": 4.3
+    },
+    {
+      "text": "various numbers and say for the editing",
+      "start": 939.701,
+      "duration": 7.1
+    },
+    {
+      "text": "skill, include points one, two,",
+      "start": 942.501,
+      "duration": 7.5
+    },
+    {
+      "text": "four, and six. Submit that and it's",
+      "start": 946.801,
+      "duration": 5.2
+    },
+    {
+      "text": "going to go through and make the skill",
+      "start": 950.001,
+      "duration": 3.6
+    },
+    {
+      "text": "better based on the feedback that I",
+      "start": 952.001,
+      "duration": 3.3
+    },
+    {
+      "text": "constantly give it. And you can see this",
+      "start": 953.601,
+      "duration": 3.8
+    },
+    {
+      "text": "whole loop in action in Peter recent",
+      "start": 955.301,
+      "duration": 4.6
+    },
+    {
+      "text": "video where he had AI call Comcast for",
+      "start": 957.401,
+      "duration": 4.3
+    },
+    {
+      "text": "him. He went back and forth with it on",
+      "start": 959.901,
+      "duration": 4.2
+    },
+    {
+      "text": "the music, the motion, the graphics and",
+      "start": 961.701,
+      "duration": 4.2
+    },
+    {
+      "text": "the edits, and it even blurred out his",
+      "start": 964.101,
+      "duration": 4
+    },
+    {
+      "text": "address and phone number all on its own.",
+      "start": 965.901,
+      "duration": 3.7
+    },
+    {
+      "text": "But that's the thing. It still took his",
+      "start": 968.101,
+      "duration": 3.6
+    },
+    {
+      "text": "creative judgment and a bunch of back",
+      "start": 969.601,
+      "duration": 4.2
+    },
+    {
+      "text": "and forth to get there. So like video",
+      "start": 971.701,
+      "duration": 5
+    },
+    {
+      "text": "editing isn't solved, like at least not",
+      "start": 973.801,
+      "duration": 3.4
+    },
+    {
+      "text": "yet.",
+      "start": 976.701,
+      "duration": 1.101
+    },
+    {
+      "text": ">> One thing I kind of",
+      "start": 977.201,
+      "duration": 3.301
+    },
+    {
+      "text": ">> find annoying is like giving me feedback",
+      "start": 977.802,
+      "duration": 4.2
+    },
+    {
+      "text": "across different timestamps. I'd be",
+      "start": 980.502,
+      "duration": 3.6
+    },
+    {
+      "text": "like, hey, three minute in, change this.",
+      "start": 982.002,
+      "duration": 3.9
+    },
+    {
+      "text": "Five minute in, change that.",
+      "start": 984.102,
+      "duration": 3.2
+    },
+    {
+      "text": "So I basically just kind of built my own",
+      "start": 985.902,
+      "duration": 4.4
+    },
+    {
+      "text": "little skill to do this.",
+      "start": 987.302,
+      "duration": 4
+    },
+    {
+      "text": "And",
+      "start": 990.302,
+      "duration": 2.2
+    },
+    {
+      "text": "like I I don't actually know how to use",
+      "start": 991.302,
+      "duration": 2.7
+    },
+    {
+      "text": "Premiere. It's like too complicated for",
+      "start": 992.502,
+      "duration": 3.6
+    },
+    {
+      "text": "me. So I I built my I built my own",
+      "start": 994.002,
+      "duration": 4.2
+    },
+    {
+      "text": "little thing and hopefully it runs soon.",
+      "start": 996.102,
+      "duration": 4.5
+    },
+    {
+      "text": "It kind of just shows me a layout",
+      "start": 998.202,
+      "duration": 5.1
+    },
+    {
+      "text": "where I can give feedback to the LM in",
+      "start": 1000.602,
+      "duration": 4.7
+    },
+    {
+      "text": "like a more visual interface.",
+      "start": 1003.302,
+      "duration": 3.4
+    },
+    {
+      "text": ">> Mm, that's smart. I like that. Yeah,",
+      "start": 1005.302,
+      "duration": 4.1
+    },
+    {
+      "text": "I've found that when it comes to video",
+      "start": 1006.702,
+      "duration": 4.8
+    },
+    {
+      "text": "editing, it seems to work really good",
+      "start": 1009.402,
+      "duration": 3.9
+    },
+    {
+      "text": "for me for like short form videos. So if",
+      "start": 1011.502,
+      "duration": 3.5
+    },
+    {
+      "text": "it's like a minute, a minute and a half,",
+      "start": 1013.302,
+      "duration": 3.9
+    },
+    {
+      "text": "I can actually almost one shot the",
+      "start": 1015.002,
+      "duration": 4.8
+    },
+    {
+      "text": "videos now just by iterating on the",
+      "start": 1017.202,
+      "duration": 4
+    },
+    {
+      "text": "skill over and over again. I've got a",
+      "start": 1019.802,
+      "duration": 3.5
+    },
+    {
+      "text": "skill dialed in that's pretty good at",
+      "start": 1021.202,
+      "duration": 3.8
+    },
+    {
+      "text": "just like one shotting those shorts. But",
+      "start": 1023.302,
+      "duration": 3.9
+    },
+    {
+      "text": "long forms I still edit Well, actually",
+      "start": 1025.002,
+      "duration": 3.9
+    },
+    {
+      "text": "hire an editor who edits some for me",
+      "start": 1027.202,
+      "duration": 3
+    },
+    {
+      "text": "manually now, still.",
+      "start": 1028.902,
+      "duration": 2.6
+    },
+    {
+      "text": ">> Yeah, long form Like for my podcast I",
+      "start": 1030.202,
+      "duration": 2.8
+    },
+    {
+      "text": "have a manual editor and then for my",
+      "start": 1031.502,
+      "duration": 3.6
+    },
+    {
+      "text": "talking head I'm using AI more. But",
+      "start": 1033.002,
+      "duration": 3.7
+    },
+    {
+      "text": "yeah, this this is the interface where I",
+      "start": 1035.102,
+      "duration": 3.3
+    },
+    {
+      "text": "can play the video and I can jump to",
+      "start": 1036.702,
+      "duration": 3.4
+    },
+    {
+      "text": "certain moments and I can leave feedback",
+      "start": 1038.402,
+      "duration": 3.7
+    },
+    {
+      "text": "of like, you know, only show three",
+      "start": 1040.102,
+      "duration": 3.4
+    },
+    {
+      "text": "things in the list.",
+      "start": 1042.102,
+      "duration": 3.5
+    },
+    {
+      "text": ">> Okay, yeah. So this is almost like a",
+      "start": 1043.502,
+      "duration": 5.1
+    },
+    {
+      "text": "frame.io sort of interface.",
+      "start": 1045.602,
+      "duration": 4.5
+    },
+    {
+      "text": "That's like a that's a",
+      "start": 1048.602,
+      "duration": 3.2
+    },
+    {
+      "text": "tool that does this. You put a video in",
+      "start": 1050.102,
+      "duration": 3.6
+    },
+    {
+      "text": "it and then you can add notes at various",
+      "start": 1051.802,
+      "duration": 3.6
+    },
+    {
+      "text": "timestamps to tell your editor like",
+      "start": 1053.702,
+      "duration": 3.8
+    },
+    {
+      "text": "where you need fixes and it's just like",
+      "start": 1055.402,
+      "duration": 4.1
+    },
+    {
+      "text": "this basically just built like rebuilt",
+      "start": 1057.502,
+      "duration": 3.9
+    },
+    {
+      "text": "that for you.",
+      "start": 1059.502,
+      "duration": 3.2
+    },
+    {
+      "text": ">> This is Yeah, and it didn't take that",
+      "start": 1061.402,
+      "duration": 2.4
+    },
+    {
+      "text": "long to build it. It took like, you",
+      "start": 1062.702,
+      "duration": 3
+    },
+    {
+      "text": "know, maybe 10 minutes to",
+      "start": 1063.802,
+      "duration": 3.7
+    },
+    {
+      "text": "for the thing. And instead of like a",
+      "start": 1065.702,
+      "duration": 3.3
+    },
+    {
+      "text": "human editor I'm leaving feedback for",
+      "start": 1067.502,
+      "duration": 4
+    },
+    {
+      "text": "the agent, right? So after after I leave",
+      "start": 1069.002,
+      "duration": 3.8
+    },
+    {
+      "text": "a bunch of notes,",
+      "start": 1071.502,
+      "duration": 3.1
+    },
+    {
+      "text": "you know, let's say fix this, then I can",
+      "start": 1072.802,
+      "duration": 3.5
+    },
+    {
+      "text": "send send notes",
+      "start": 1074.602,
+      "duration": 4.1
+    },
+    {
+      "text": "and then and then if it works it will",
+      "start": 1076.302,
+      "duration": 4.4
+    },
+    {
+      "text": "basically Yeah, the agent's now working",
+      "start": 1078.702,
+      "duration": 2.8
+    },
+    {
+      "text": "to try to fix my notes.",
+      "start": 1080.702,
+      "duration": 2.5
+    },
+    {
+      "text": ">> that. I love that. That is that is such",
+      "start": 1081.502,
+      "duration": 3.4
+    },
+    {
+      "text": "a smart way to do it. And and I'm",
+      "start": 1083.202,
+      "duration": 3.7
+    },
+    {
+      "text": "assuming that the podcast workflow is",
+      "start": 1084.902,
+      "duration": 3.8
+    },
+    {
+      "text": "very very similar to the the video",
+      "start": 1086.902,
+      "duration": 2.7
+    },
+    {
+      "text": "workflow.",
+      "start": 1088.702,
+      "duration": 2.4
+    },
+    {
+      "text": ">> Uh it's very similar. The podcast prep",
+      "start": 1089.602,
+      "duration": 3
+    },
+    {
+      "text": "I'm doing an episode with Matt Wolf to",
+      "start": 1091.102,
+      "duration": 2.9
+    },
+    {
+      "text": "share our AI workflows. And this is a",
+      "start": 1092.602,
+      "duration": 2.9
+    },
+    {
+      "text": "skill that I use.",
+      "start": 1094.002,
+      "duration": 3.2
+    },
+    {
+      "text": "And basically it does a bunch of",
+      "start": 1095.502,
+      "duration": 4.5
+    },
+    {
+      "text": "research on you and workflow workflows.",
+      "start": 1097.202,
+      "duration": 4.401
+    },
+    {
+      "text": "And then it found like your top insights",
+      "start": 1100.002,
+      "duration": 3.501
+    },
+    {
+      "text": "from some some somewhere. Starts each",
+      "start": 1101.603,
+      "duration": 3.4
+    },
+    {
+      "text": "day in a dashboard he built himself. The",
+      "start": 1103.503,
+      "duration": 2.6
+    },
+    {
+      "text": "wolf control tower. Okay, this sounds",
+      "start": 1105.003,
+      "duration": 2.9
+    },
+    {
+      "text": "interesting. [laughter]",
+      "start": 1106.103,
+      "duration": 3.6
+    },
+    {
+      "text": "And then I always like to",
+      "start": 1107.903,
+      "duration": 4.2
+    },
+    {
+      "text": "uh have it run thumbnail title,",
+      "start": 1109.703,
+      "duration": 2.8
+    },
+    {
+      "text": ">> Mhm.",
+      "start": 1112.103,
+      "duration": 1.6
+    },
+    {
+      "text": ">> uh which is my other other other scale",
+      "start": 1112.503,
+      "duration": 3.1
+    },
+    {
+      "text": "to kind of try to figure out the angle",
+      "start": 1113.703,
+      "duration": 3.5
+    },
+    {
+      "text": "cuz you know like with YouTube the",
+      "start": 1115.603,
+      "duration": 2.9
+    },
+    {
+      "text": "thumbnail and like if people don't click",
+      "start": 1117.203,
+      "duration": 2.3
+    },
+    {
+      "text": "into the podcast then no one's going to",
+      "start": 1118.503,
+      "duration": 2.4
+    },
+    {
+      "text": "watch it, right? So you got to find the",
+      "start": 1119.503,
+      "duration": 3.2
+    },
+    {
+      "text": "right angle. So lately I actually got it",
+      "start": 1120.903,
+      "duration": 3.6
+    },
+    {
+      "text": "to like basically like actually copy the",
+      "start": 1122.703,
+      "duration": 3.6
+    },
+    {
+      "text": "thumbnail screenshots of things that are",
+      "start": 1124.503,
+      "duration": 2.6
+    },
+    {
+      "text": "doing well.",
+      "start": 1126.303,
+      "duration": 1.3
+    },
+    {
+      "text": ">> Mhm.",
+      "start": 1127.103,
+      "duration": 2.5
+    },
+    {
+      "text": ">> So here's some different angles and",
+      "start": 1127.603,
+      "duration": 4.1
+    },
+    {
+      "text": "based on these research examples it",
+      "start": 1129.603,
+      "duration": 4.1
+    },
+    {
+      "text": "suggests some combination. So like you",
+      "start": 1131.703,
+      "duration": 4.3
+    },
+    {
+      "text": "know copy our daily AI workflows, the AI",
+      "start": 1133.703,
+      "duration": 4
+    },
+    {
+      "text": "workflows two YouTubers use every day.",
+      "start": 1136.003,
+      "duration": 2.2
+    },
+    {
+      "text": ">> Yeah.",
+      "start": 1137.703,
+      "duration": 1.355
+    },
+    {
+      "text": ">> I don't know",
+      "start": 1138.203,
+      "duration": 2
+    },
+    {
+      "text": "[laughter] cuz it's a good start. And",
+      "start": 1139.058,
+      "duration": 3.045
+    },
+    {
+      "text": "then it creates the draft the draft",
+      "start": 1140.203,
+      "duration": 3.2
+    },
+    {
+      "text": "interview guide, you know. Okay, let's",
+      "start": 1142.103,
+      "duration": 2.5
+    },
+    {
+      "text": "start with mornings. Can you show us the",
+      "start": 1143.403,
+      "duration": 2.6
+    },
+    {
+      "text": "wolf control tower and walk through what",
+      "start": 1144.603,
+      "duration": 2.9
+    },
+    {
+      "text": "you checking that first hour? So it",
+      "start": 1146.003,
+      "duration": 3.1
+    },
+    {
+      "text": "creates this interview guide and",
+      "start": 1147.503,
+      "duration": 3.1
+    },
+    {
+      "text": "obviously it's not perfect. And then",
+      "start": 1149.103,
+      "duration": 2.9
+    },
+    {
+      "text": "usually I tell to make a linear ticket",
+      "start": 1150.603,
+      "duration": 3.3
+    },
+    {
+      "text": "and then I kind of do a manual pass. But",
+      "start": 1152.003,
+      "duration": 4.3
+    },
+    {
+      "text": "eventually we get to a point where we",
+      "start": 1153.903,
+      "duration": 3.4
+    },
+    {
+      "text": "have an interview guide that I can",
+      "start": 1156.303,
+      "duration": 3.8
+    },
+    {
+      "text": "basically share with you like if if",
+      "start": 1157.303,
+      "duration": 4.3
+    },
+    {
+      "text": "you're the guest so you can prefer it",
+      "start": 1160.103,
+      "duration": 3
+    },
+    {
+      "text": "and then we can do the podcast.",
+      "start": 1161.603,
+      "duration": 2.7
+    },
+    {
+      "text": ">> Now to make this work you really only",
+      "start": 1163.103,
+      "duration": 3.1
+    },
+    {
+      "text": "need to give it four things. You need to",
+      "start": 1164.303,
+      "duration": 3.7
+    },
+    {
+      "text": "tell it who the guest is, you need to",
+      "start": 1166.203,
+      "duration": 3.3
+    },
+    {
+      "text": "tell it what you're talking about, who",
+      "start": 1168.003,
+      "duration": 2.8
+    },
+    {
+      "text": "the audience is that you're trying to",
+      "start": 1169.503,
+      "duration": 3.6
+    },
+    {
+      "text": "get in front of, and the actual format",
+      "start": 1170.803,
+      "duration": 4.3
+    },
+    {
+      "text": "of the interview. And then down here I'm",
+      "start": 1173.103,
+      "duration": 4.5
+    },
+    {
+      "text": "asking it for some sources, some",
+      "start": 1175.103,
+      "duration": 4.6
+    },
+    {
+      "text": "possible angles, and a handful of",
+      "start": 1177.603,
+      "duration": 3.8
+    },
+    {
+      "text": "questions that will actually build on",
+      "start": 1179.703,
+      "duration": 3.3
+    },
+    {
+      "text": "each other. I like these to feel like",
+      "start": 1181.403,
+      "duration": 3.3
+    },
+    {
+      "text": "conversations and not like",
+      "start": 1183.003,
+      "duration": 3.8
+    },
+    {
+      "text": "questionnaires or you know straight up",
+      "start": 1184.703,
+      "duration": 3.8
+    },
+    {
+      "text": "podcast interviews. And it came back",
+      "start": 1186.803,
+      "duration": 3.1
+    },
+    {
+      "text": "with this whole report here that we can",
+      "start": 1188.503,
+      "duration": 3.6
+    },
+    {
+      "text": "use to prep for our conversation. When",
+      "start": 1189.903,
+      "duration": 4.7
+    },
+    {
+      "text": "we come down to the episode angles, look",
+      "start": 1192.103,
+      "duration": 4.7
+    },
+    {
+      "text": "at this. The AI chief of staff that runs",
+      "start": 1194.603,
+      "duration": 4.6
+    },
+    {
+      "text": "a 1 million one person business, which",
+      "start": 1196.803,
+      "duration": 4.3
+    },
+    {
+      "text": "you know is pretty much what we leaned",
+      "start": 1199.203,
+      "duration": 4.9
+    },
+    {
+      "text": "into in this version that you're seeing.",
+      "start": 1201.103,
+      "duration": 4.7
+    },
+    {
+      "text": "And then down here we have a guest guide",
+      "start": 1204.103,
+      "duration": 3.9
+    },
+    {
+      "text": "for Peter so that we can prep him for",
+      "start": 1205.803,
+      "duration": 4.4
+    },
+    {
+      "text": "what he's about to come into. Now one",
+      "start": 1208.003,
+      "duration": 4.2
+    },
+    {
+      "text": "thing I still personally don't hand off",
+      "start": 1210.203,
+      "duration": 4.8
+    },
+    {
+      "text": "to AI is titling these episodes. For",
+      "start": 1212.203,
+      "duration": 5.1
+    },
+    {
+      "text": "whatever reason I still feel like AI is",
+      "start": 1215.003,
+      "duration": 4.6
+    },
+    {
+      "text": "pretty bad at titling. And when it comes",
+      "start": 1217.303,
+      "duration": 4.6
+    },
+    {
+      "text": "to YouTube content that's like one of",
+      "start": 1219.603,
+      "duration": 4.702
+    },
+    {
+      "text": "the most important parts. So, yeah, I",
+      "start": 1221.903,
+      "duration": 4.902
+    },
+    {
+      "text": "still work with my producers and editors",
+      "start": 1224.305,
+      "duration": 4.7
+    },
+    {
+      "text": "to come up with titles. Now, Peter also",
+      "start": 1226.805,
+      "duration": 3.6
+    },
+    {
+      "text": "has a bunch of stuff running on",
+      "start": 1229.005,
+      "duration": 3.3
+    },
+    {
+      "text": "schedules, so I went ahead and asked him",
+      "start": 1230.405,
+      "duration": 4.2
+    },
+    {
+      "text": "about that next. So, what about the the",
+      "start": 1232.305,
+      "duration": 3.9
+    },
+    {
+      "text": "scheduled stuff down at the bottom? Is",
+      "start": 1234.605,
+      "duration": 3.2
+    },
+    {
+      "text": "that kind of the same stuff that your",
+      "start": 1236.205,
+      "duration": 3.6
+    },
+    {
+      "text": "chief of staff does? Is Is that the same",
+      "start": 1237.805,
+      "duration": 3.5
+    },
+    {
+      "text": "scheduled stuff or is that different?",
+      "start": 1239.805,
+      "duration": 2.8
+    },
+    {
+      "text": ">> Uh it's a little bit different. Let Let",
+      "start": 1241.305,
+      "duration": 2.9
+    },
+    {
+      "text": "me show you example. So, basically like",
+      "start": 1242.605,
+      "duration": 3.3
+    },
+    {
+      "text": "I have these scheduled things and I use",
+      "start": 1244.205,
+      "duration": 3.6
+    },
+    {
+      "text": "too many AI apps and threads. So, like",
+      "start": 1245.905,
+      "duration": 3.3
+    },
+    {
+      "text": "for me to actually read this stuff, I",
+      "start": 1247.805,
+      "duration": 3.1
+    },
+    {
+      "text": "have to get it to send me emails cuz I",
+      "start": 1249.205,
+      "duration": 3.1
+    },
+    {
+      "text": "actually read my emails. So, here are",
+      "start": 1250.905,
+      "duration": 3
+    },
+    {
+      "text": "some examples of stuff that I get,",
+      "start": 1252.305,
+      "duration": 3.6
+    },
+    {
+      "text": "right? This is like my weekly business",
+      "start": 1253.905,
+      "duration": 2.9
+    },
+    {
+      "text": "review thing.",
+      "start": 1255.905,
+      "duration": 1.5
+    },
+    {
+      "text": ">> Mhm.",
+      "start": 1256.805,
+      "duration": 1.7
+    },
+    {
+      "text": ">> So, basically like it pulls all these",
+      "start": 1257.405,
+      "duration": 2.7
+    },
+    {
+      "text": "stats and then sends me like a summary",
+      "start": 1258.505,
+      "duration": 3.6
+    },
+    {
+      "text": "of how things are doing. Like this",
+      "start": 1260.105,
+      "duration": 3.1
+    },
+    {
+      "text": "course that I launched is doing pretty",
+      "start": 1262.105,
+      "duration": 2.7
+    },
+    {
+      "text": "pretty well for the newsletter. The",
+      "start": 1263.205,
+      "duration": 2.9
+    },
+    {
+      "text": "funnel is doing well, blah blah blah.",
+      "start": 1264.805,
+      "duration": 2.8
+    },
+    {
+      "text": "And And then it researches like a bunch",
+      "start": 1266.105,
+      "duration": 3.2
+    },
+    {
+      "text": "of other channels. Uh so, that's like my",
+      "start": 1267.605,
+      "duration": 3.9
+    },
+    {
+      "text": "business email. And then this is my",
+      "start": 1269.305,
+      "duration": 3.5
+    },
+    {
+      "text": "weekend email like cuz you know in the",
+      "start": 1271.505,
+      "duration": 2.7
+    },
+    {
+      "text": "Bay Area it's kind of boring. So, like I",
+      "start": 1272.805,
+      "duration": 2.4
+    },
+    {
+      "text": "have to",
+      "start": 1274.205,
+      "duration": 3.9
+    },
+    {
+      "text": "I I I get to search the local mom blogs",
+      "start": 1275.205,
+      "duration": 4.2
+    },
+    {
+      "text": "and stuff to help me find interesting",
+      "start": 1278.105,
+      "duration": 3.1
+    },
+    {
+      "text": "stuff to do with my kid kids. [laughter]",
+      "start": 1279.405,
+      "duration": 4.3
+    },
+    {
+      "text": "Yeah. And then uh my my little training",
+      "start": 1281.205,
+      "duration": 4.9
+    },
+    {
+      "text": "thing where I actually vibe coded my own",
+      "start": 1283.705,
+      "duration": 3.4
+    },
+    {
+      "text": "fitness app.",
+      "start": 1286.105,
+      "duration": 1.3
+    },
+    {
+      "text": ">> Mhm.",
+      "start": 1287.105,
+      "duration": 2.7
+    },
+    {
+      "text": ">> And then it has like a MCP that takes my",
+      "start": 1287.405,
+      "duration": 4.5
+    },
+    {
+      "text": "lift lifting stats. And then it sends me",
+      "start": 1289.805,
+      "duration": 3.5
+    },
+    {
+      "text": "like a summary of how things are going.",
+      "start": 1291.905,
+      "duration": 3
+    },
+    {
+      "text": ">> One thing Peter does that I really like,",
+      "start": 1293.305,
+      "duration": 3.8
+    },
+    {
+      "text": "instead of one giant AI that does",
+      "start": 1294.905,
+      "duration": 4.4
+    },
+    {
+      "text": "everything, he gives separate bots",
+      "start": 1297.105,
+      "duration": 4.1
+    },
+    {
+      "text": "specific jobs. And this works because",
+      "start": 1299.305,
+      "duration": 3.9
+    },
+    {
+      "text": "each one has a really clear job. For",
+      "start": 1301.205,
+      "duration": 3.9
+    },
+    {
+      "text": "every bot, you want to define three",
+      "start": 1303.205,
+      "duration": 3.7
+    },
+    {
+      "text": "things. What its purpose is, what it",
+      "start": 1305.105,
+      "duration": 4.5
+    },
+    {
+      "text": "needs to do the job, and what good looks",
+      "start": 1306.905,
+      "duration": 4.7
+    },
+    {
+      "text": "like. If it's recurring, add when it",
+      "start": 1309.605,
+      "duration": 4.3
+    },
+    {
+      "text": "runs and where it sends the results. For",
+      "start": 1311.605,
+      "duration": 3.4
+    },
+    {
+      "text": "this example, I'm going to work with",
+      "start": 1313.905,
+      "duration": 3.6
+    },
+    {
+      "text": "something that I do often, and that's",
+      "start": 1315.005,
+      "duration": 5.3
+    },
+    {
+      "text": "practice my guitar and my bass. I'm",
+      "start": 1317.505,
+      "duration": 4.4
+    },
+    {
+      "text": "actually trying to get a lot better at",
+      "start": 1320.305,
+      "duration": 3.4
+    },
+    {
+      "text": "bass. I've played guitar my whole life.",
+      "start": 1321.905,
+      "duration": 5.1
+    },
+    {
+      "text": "So, let's make a learn to play bass",
+      "start": 1323.705,
+      "duration": 4.3
+    },
+    {
+      "text": "weekly check-in.",
+      "start": 1327.005,
+      "duration": 2.7
+    },
+    {
+      "text": ">> Slap at the bass, man. Slapping the",
+      "start": 1328.005,
+      "duration": 4.2
+    },
+    {
+      "text": "bass, man. Slap at that bass, man.",
+      "start": 1329.705,
+      "duration": 3.6
+    },
+    {
+      "text": ">> For this one, I'm going to create a new",
+      "start": 1332.205,
+      "duration": 2.5
+    },
+    {
+      "text": "project. So, I'll click up here on",
+      "start": 1333.305,
+      "duration": 3.5
+    },
+    {
+      "text": "projects. Bass coach. Your goal is to",
+      "start": 1334.705,
+      "duration": 4.1
+    },
+    {
+      "text": "help me learn how to play the bass, help",
+      "start": 1336.805,
+      "duration": 3.8
+    },
+    {
+      "text": "me keep up with a practice schedule, and",
+      "start": 1338.805,
+      "duration": 3.8
+    },
+    {
+      "text": "ensure that I'm increasing in difficulty",
+      "start": 1340.605,
+      "duration": 3.8
+    },
+    {
+      "text": "and not just playing the same stuff over",
+      "start": 1342.605,
+      "duration": 2.7
+    },
+    {
+      "text": "and over again. Now, under our",
+      "start": 1344.405,
+      "duration": 2.201
+    },
+    {
+      "text": "instructions, here's what my custom",
+      "start": 1345.305,
+      "duration": 3.001
+    },
+    {
+      "text": "instructions look like. Feel free to",
+      "start": 1346.606,
+      "duration": 3.7
+    },
+    {
+      "text": "pause on the screen, but I'm basically",
+      "start": 1348.306,
+      "duration": 3.9
+    },
+    {
+      "text": "saying, I want to learn the base and I",
+      "start": 1350.306,
+      "duration": 3.2
+    },
+    {
+      "text": "want it to get progressively harder and",
+      "start": 1352.206,
+      "duration": 4.7
+    },
+    {
+      "text": "harder each week. And you can look at my",
+      "start": 1353.506,
+      "duration": 5.5
+    },
+    {
+      "text": "practice log to help me keep up with",
+      "start": 1356.906,
+      "duration": 4.8
+    },
+    {
+      "text": "that. So here's a practice log of songs",
+      "start": 1359.006,
+      "duration": 4.6
+    },
+    {
+      "text": "I've been practicing on the base along",
+      "start": 1361.706,
+      "duration": 4.9
+    },
+    {
+      "text": "with how long I practice, my notes, my",
+      "start": 1363.606,
+      "duration": 4.7
+    },
+    {
+      "text": "rating for how well I think I played",
+      "start": 1366.606,
+      "duration": 4
+    },
+    {
+      "text": "them. And I can grab this spreadsheet",
+      "start": 1368.306,
+      "duration": 3.7
+    },
+    {
+      "text": "here. Now I can come over here to",
+      "start": 1370.606,
+      "duration": 3.9
+    },
+    {
+      "text": "context, click add, and then come over",
+      "start": 1372.006,
+      "duration": 4.2
+    },
+    {
+      "text": "to drive. And then up here it says",
+      "start": 1374.506,
+      "duration": 3.9
+    },
+    {
+      "text": "search resources or paste URL. I can",
+      "start": 1376.206,
+      "duration": 5.1
+    },
+    {
+      "text": "paste the URL to that Google Drive link.",
+      "start": 1378.406,
+      "duration": 4.8
+    },
+    {
+      "text": "And if I click on context, you can see",
+      "start": 1381.306,
+      "duration": 4.8
+    },
+    {
+      "text": "our base practice log is going to get",
+      "start": 1383.206,
+      "duration": 5.2
+    },
+    {
+      "text": "synced via the MCP. So it'll be able to",
+      "start": 1386.106,
+      "duration": 4.2
+    },
+    {
+      "text": "continually watch that. Give me this",
+      "start": 1388.406,
+      "duration": 3.8
+    },
+    {
+      "text": "week's check in. And here's what it",
+      "start": 1390.306,
+      "duration": 3.6
+    },
+    {
+      "text": "tells me, going song by song on the",
+      "start": 1392.206,
+      "duration": 3.4
+    },
+    {
+      "text": "songs I'm learning, things that are",
+      "start": 1393.906,
+      "duration": 3.4
+    },
+    {
+      "text": "against my goal, things that are, you",
+      "start": 1395.606,
+      "duration": 3.9
+    },
+    {
+      "text": "know, working towards my goals, and one",
+      "start": 1397.306,
+      "duration": 4
+    },
+    {
+      "text": "change for next week. Now if I come back",
+      "start": 1399.506,
+      "duration": 4.8
+    },
+    {
+      "text": "to this project, I can now tell it to",
+      "start": 1401.306,
+      "duration": 6.9
+    },
+    {
+      "text": "give me my weekly check in and have it",
+      "start": 1404.306,
+      "duration": 5.1
+    },
+    {
+      "text": "send",
+      "start": 1408.206,
+      "duration": 6.1
+    },
+    {
+      "text": "weekly on Sunday nights at 6:30 p.m.",
+      "start": 1409.406,
+      "duration": 5.9
+    },
+    {
+      "text": "Maybe you don't want to use a",
+      "start": 1414.306,
+      "duration": 2.2
+    },
+    {
+      "text": "spreadsheet or you don't have a",
+      "start": 1415.306,
+      "duration": 3
+    },
+    {
+      "text": "spreadsheet. Well, that's where creating",
+      "start": 1416.506,
+      "duration": 3.8
+    },
+    {
+      "text": "a quick and easy app comes in. I could",
+      "start": 1418.306,
+      "duration": 3.8
+    },
+    {
+      "text": "use this same project that already has",
+      "start": 1420.306,
+      "duration": 3.4
+    },
+    {
+      "text": "all of the context we've given it and",
+      "start": 1422.106,
+      "duration": 2.4
+    },
+    {
+      "text": "just tell it to be a simple practice",
+      "start": 1423.706,
+      "duration": 1.8
+    },
+    {
+      "text": "logger. I pick a song, enter dates, how",
+      "start": 1424.506,
+      "duration": 1.6
+    },
+    {
+      "text": "well I think I played it, and any",
+      "start": 1425.506,
+      "duration": 1.5
+    },
+    {
+      "text": "additional notes, and it saves my",
+      "start": 1426.106,
+      "duration": 2.2
+    },
+    {
+      "text": "history. And just a couple minutes",
+      "start": 1427.006,
+      "duration": 4.1
+    },
+    {
+      "text": "later, we have a simple app here. Let",
+      "start": 1428.306,
+      "duration": 5
+    },
+    {
+      "text": "say I've been working on hysteria and I",
+      "start": 1431.106,
+      "duration": 5.2
+    },
+    {
+      "text": "practiced today for 20 minutes. I can",
+      "start": 1433.306,
+      "duration": 5.3
+    },
+    {
+      "text": "rate myself on how well I did, add some",
+      "start": 1436.306,
+      "duration": 4.5
+    },
+    {
+      "text": "notes, and it will update that session.",
+      "start": 1438.606,
+      "duration": 3.7
+    },
+    {
+      "text": ">> I really like Rockbot because you can",
+      "start": 1440.806,
+      "duration": 3.9
+    },
+    {
+      "text": "basically build a bot for each job that",
+      "start": 1442.306,
+      "duration": 4.2
+    },
+    {
+      "text": "you have, right? So like I have a I have",
+      "start": 1444.706,
+      "duration": 3.3
+    },
+    {
+      "text": "a producer bot that does research for",
+      "start": 1446.506,
+      "duration": 3.5
+    },
+    {
+      "text": "him for me. And I have another bot here",
+      "start": 1448.006,
+      "duration": 4.1
+    },
+    {
+      "text": "that does whatever errands my wife wants",
+      "start": 1450.006,
+      "duration": 4.6
+    },
+    {
+      "text": "me to run. [laughter]",
+      "start": 1452.106,
+      "duration": 4.4
+    },
+    {
+      "text": "Like I'm I'm like a terrible chef, but",
+      "start": 1454.606,
+      "duration": 3.4
+    },
+    {
+      "text": "now that I'm kind of like unemployed and",
+      "start": 1456.506,
+      "duration": 3.6
+    },
+    {
+      "text": "making YouTube videos, I kind of",
+      "start": 1458.006,
+      "duration": 4.2
+    },
+    {
+      "text": "have to cook. So I I made a I I made",
+      "start": 1460.106,
+      "duration": 3.9
+    },
+    {
+      "text": "like a little app for myself to to cook",
+      "start": 1462.206,
+      "duration": 3.3
+    },
+    {
+      "text": "cook stuff in the air fryer and in the",
+      "start": 1464.006,
+      "duration": 2
+    },
+    {
+      "text": "pan.",
+      "start": 1465.506,
+      "duration": 2.1
+    },
+    {
+      "text": ">> For Peter's producer bot, one of the",
+      "start": 1466.006,
+      "duration": 3.601
+    },
+    {
+      "text": "most useful things it sends him is a",
+      "start": 1467.606,
+      "duration": 4.101
+    },
+    {
+      "text": "list of what's getting attention on X",
+      "start": 1469.607,
+      "duration": 4
+    },
+    {
+      "text": "before it takes off on YouTube, which I",
+      "start": 1471.707,
+      "duration": 2.9
+    },
+    {
+      "text": "think is pretty cool.",
+      "start": 1473.607,
+      "duration": 3.5
+    },
+    {
+      "text": ">> For video ideas, usually this AI stuff",
+      "start": 1474.607,
+      "duration": 5
+    },
+    {
+      "text": "breaks on X first and then makes it over",
+      "start": 1477.107,
+      "duration": 3.9
+    },
+    {
+      "text": "to YouTube and LinkedIn and these other",
+      "start": 1479.607,
+      "duration": 2.5
+    },
+    {
+      "text": "platforms, right?",
+      "start": 1481.007,
+      "duration": 4.401
+    },
+    {
+      "text": ">> And then Facebook two months later.",
+      "start": 1482.107,
+      "duration": 3.301
+    },
+    {
+      "text": ">> Yeah, exactly. [laughter] So I have it",
+      "start": 1485.507,
+      "duration": 4.8
+    },
+    {
+      "text": "research X data on like breaking topics",
+      "start": 1487.908,
+      "duration": 4.299
+    },
+    {
+      "text": "and compare with YouTube. So like this",
+      "start": 1490.307,
+      "duration": 3.2
+    },
+    {
+      "text": "is not perfect, but I think it's pretty",
+      "start": 1492.207,
+      "duration": 2.9
+    },
+    {
+      "text": "useful a lot of times. It makes this",
+      "start": 1493.507,
+      "duration": 4.2
+    },
+    {
+      "text": "like report and this is like how many X",
+      "start": 1495.107,
+      "duration": 5.301
+    },
+    {
+      "text": "posts uh over the past seven days and",
+      "start": 1497.707,
+      "duration": 4.5
+    },
+    {
+      "text": "also how many channels have made video",
+      "start": 1500.408,
+      "duration": 4
+    },
+    {
+      "text": "videos on this top topic. Theoretically,",
+      "start": 1502.207,
+      "duration": 4.5
+    },
+    {
+      "text": "you can find gaps where it's like really",
+      "start": 1504.408,
+      "duration": 4
+    },
+    {
+      "text": "trending on X, but people haven't really",
+      "start": 1506.707,
+      "duration": 3.4
+    },
+    {
+      "text": "made a ton of videos on it.",
+      "start": 1508.408,
+      "duration": 3.199
+    },
+    {
+      "text": "And then and then you can like maybe",
+      "start": 1510.107,
+      "duration": 3.1
+    },
+    {
+      "text": "make a video on it and like, you know,",
+      "start": 1511.607,
+      "duration": 2.801
+    },
+    {
+      "text": "find a niche for yourself.",
+      "start": 1513.207,
+      "duration": 2.9
+    },
+    {
+      "text": ">> Yeah, I I like that. It's funny. The in",
+      "start": 1514.408,
+      "duration": 3.599
+    },
+    {
+      "text": "my very very early days of YouTube back",
+      "start": 1516.107,
+      "duration": 5.6
+    },
+    {
+      "text": "in like 2022, 20 early 2023, like that",
+      "start": 1518.007,
+      "duration": 6
+    },
+    {
+      "text": "was my core strategy was find what was",
+      "start": 1521.707,
+      "duration": 4.4
+    },
+    {
+      "text": "trending on X or find a cool workflow",
+      "start": 1524.007,
+      "duration": 3.5
+    },
+    {
+      "text": "that somebody showed off or find a",
+      "start": 1526.107,
+      "duration": 3.2
+    },
+    {
+      "text": "really cool video that was going viral",
+      "start": 1527.507,
+      "duration": 3.7
+    },
+    {
+      "text": "on X and make a YouTube video about it",
+      "start": 1529.307,
+      "duration": 3.4
+    },
+    {
+      "text": "cuz it wasn't most people weren't",
+      "start": 1531.207,
+      "duration": 3.3
+    },
+    {
+      "text": "finding it on YouTube yet. So it was",
+      "start": 1532.707,
+      "duration": 4.5
+    },
+    {
+      "text": "almost like X was like the the sort of",
+      "start": 1534.507,
+      "duration": 5
+    },
+    {
+      "text": "signal and I would go and find like what",
+      "start": 1537.207,
+      "duration": 4.201
+    },
+    {
+      "text": "the signal was alerting me of and then I",
+      "start": 1539.507,
+      "duration": 3.401
+    },
+    {
+      "text": "would go and make a YouTube video about",
+      "start": 1541.408,
+      "duration": 2.899
+    },
+    {
+      "text": "that. Obviously, I would credit the X",
+      "start": 1542.908,
+      "duration": 2.899
+    },
+    {
+      "text": "creator and I would link back to them",
+      "start": 1544.307,
+      "duration": 2.8
+    },
+    {
+      "text": "and all that kind of stuff and that was",
+      "start": 1545.807,
+      "duration": 3.9
+    },
+    {
+      "text": "like a very good formula for success on",
+      "start": 1547.107,
+      "duration": 4.2
+    },
+    {
+      "text": "YouTube at least a couple years ago it",
+      "start": 1549.707,
+      "duration": 1.9
+    },
+    {
+      "text": "was.",
+      "start": 1551.307,
+      "duration": 1.5
+    },
+    {
+      "text": ">> Probably is like I mean you have to use",
+      "start": 1551.607,
+      "duration": 2.6
+    },
+    {
+      "text": "your judgment too, but like it probably",
+      "start": 1552.807,
+      "duration": 2.7
+    },
+    {
+      "text": "still works, right? Cuz a lot of the AI",
+      "start": 1554.207,
+      "duration": 2.8
+    },
+    {
+      "text": "chatter happens on X first.",
+      "start": 1555.507,
+      "duration": 3.2
+    },
+    {
+      "text": ">> Yeah, absolutely. Absolutely.",
+      "start": 1557.007,
+      "duration": 3.7
+    },
+    {
+      "text": ">> My my one last note is like, you know,",
+      "start": 1558.707,
+      "duration": 3.8
+    },
+    {
+      "text": "it's very easy to just get the LMs to",
+      "start": 1560.707,
+      "duration": 3.5
+    },
+    {
+      "text": "make updates to your skills or like make",
+      "start": 1562.507,
+      "duration": 3.401
+    },
+    {
+      "text": "updates to your docs without look look",
+      "start": 1564.207,
+      "duration": 2.701
+    },
+    {
+      "text": "at it.",
+      "start": 1565.908,
+      "duration": 3.5
+    },
+    {
+      "text": "And and like I I I still think uh human",
+      "start": 1566.908,
+      "duration": 4.699
+    },
+    {
+      "text": "judgment taste really matters. I may for",
+      "start": 1569.408,
+      "duration": 4.899
+    },
+    {
+      "text": "example, I may get the AI to like",
+      "start": 1571.607,
+      "duration": 4
+    },
+    {
+      "text": "check my newsletter post for spelling",
+      "start": 1574.307,
+      "duration": 2.5
+    },
+    {
+      "text": "and grammar mistakes or like do some",
+      "start": 1575.607,
+      "duration": 3.301
+    },
+    {
+      "text": "cleanup, right? But I always say like,",
+      "start": 1576.807,
+      "duration": 4.4
+    },
+    {
+      "text": "hey, give me the exact before and after",
+      "start": 1578.908,
+      "duration": 4.199
+    },
+    {
+      "text": "copy that you changed in a number list",
+      "start": 1581.207,
+      "duration": 4.201
+    },
+    {
+      "text": "list. You know, give it give it to me in",
+      "start": 1583.107,
+      "duration": 4.4
+    },
+    {
+      "text": "the chat so then I can say like, okay,",
+      "start": 1585.408,
+      "duration": 3.799
+    },
+    {
+      "text": "one to eight make sense, but nine",
+      "start": 1587.507,
+      "duration": 3
+    },
+    {
+      "text": "doesn't make any sense. Don't do nine.",
+      "start": 1589.207,
+      "duration": 3.602
+    },
+    {
+      "text": "So I I can I just do a human pass, like",
+      "start": 1590.507,
+      "duration": 3.502
+    },
+    {
+      "text": "get my human eyes on it.",
+      "start": 1592.809,
+      "duration": 3
+    },
+    {
+      "text": ">> It That's with every skill you put out,",
+      "start": 1594.009,
+      "duration": 3.7
+    },
+    {
+      "text": "you kind of do an extra audit on the",
+      "start": 1595.809,
+      "duration": 2.4
+    },
+    {
+      "text": "skill.",
+      "start": 1597.709,
+      "duration": 2.5
+    },
+    {
+      "text": ">> And anything that's like user-facing or",
+      "start": 1598.209,
+      "duration": 3.3
+    },
+    {
+      "text": "customer-facing, I always like to have",
+      "start": 1600.209,
+      "duration": 4
+    },
+    {
+      "text": "my human eyes on it first first. Yeah.",
+      "start": 1601.509,
+      "duration": 3
+    },
+    {
+      "text": ">> Got you.",
+      "start": 1604.209,
+      "duration": 1.7
+    },
+    {
+      "text": ">> And the the skill the skill too If it",
+      "start": 1604.509,
+      "duration": 2.6
+    },
+    {
+      "text": "wants to make a ton of updates to",
+      "start": 1605.909,
+      "duration": 3.1
+    },
+    {
+      "text": "my skills, then I'm like, okay, give me",
+      "start": 1607.109,
+      "duration": 4.5
+    },
+    {
+      "text": "a number list exactly before and after",
+      "start": 1609.009,
+      "duration": 3.9
+    },
+    {
+      "text": "what copy you're going to change in my",
+      "start": 1611.609,
+      "duration": 1.6
+    },
+    {
+      "text": "skill.",
+      "start": 1612.909,
+      "duration": 2
+    },
+    {
+      "text": ">> So, huge thanks to Peter for actually",
+      "start": 1613.209,
+      "duration": 3.4
+    },
+    {
+      "text": "opening up his system and showing me",
+      "start": 1614.909,
+      "duration": 4
+    },
+    {
+      "text": "like the real stuff and not some",
+      "start": 1616.609,
+      "duration": 4.2
+    },
+    {
+      "text": "polished demo. If you take just one",
+      "start": 1618.909,
+      "duration": 4
+    },
+    {
+      "text": "thing away from this one, don't try to",
+      "start": 1620.809,
+      "duration": 4.8
+    },
+    {
+      "text": "build all of this. Pick one workflow",
+      "start": 1622.909,
+      "duration": 4.4
+    },
+    {
+      "text": "that would actually save you time, give",
+      "start": 1625.609,
+      "duration": 4.4
+    },
+    {
+      "text": "it good context like Peter's one-page",
+      "start": 1627.309,
+      "duration": 4.5
+    },
+    {
+      "text": "plan, then just use it and keep",
+      "start": 1630.009,
+      "duration": 3.7
+    },
+    {
+      "text": "improving it as you go. Now, if you want",
+      "start": 1631.809,
+      "duration": 3.3
+    },
+    {
+      "text": "more from Peter, go check out his",
+      "start": 1633.709,
+      "duration": 2.9
+    },
+    {
+      "text": "YouTube channel. I'll link it up in the",
+      "start": 1635.109,
+      "duration": 3.2
+    },
+    {
+      "text": "description and head over to",
+      "start": 1636.609,
+      "duration": 4.3
+    },
+    {
+      "text": "behindthecraft at behindthecraft.com.",
+      "start": 1638.309,
+      "duration": 4.4
+    },
+    {
+      "text": "That's where his membership is and he's",
+      "start": 1640.909,
+      "duration": 3.7
+    },
+    {
+      "text": "got all of the various skills he's built",
+      "start": 1642.709,
+      "duration": 3.4
+    },
+    {
+      "text": "inside of there. And that's what I got",
+      "start": 1644.609,
+      "duration": 2.9
+    },
+    {
+      "text": "for you today. If you like this one,",
+      "start": 1646.109,
+      "duration": 3.3
+    },
+    {
+      "text": "give it a like and a subscribe so I know",
+      "start": 1647.509,
+      "duration": 3.5
+    },
+    {
+      "text": "you're digging these show me your",
+      "start": 1649.409,
+      "duration": 4.1
+    },
+    {
+      "text": "workflow episodes and, you know, that'll",
+      "start": 1651.009,
+      "duration": 4.7
+    },
+    {
+      "text": "make me motivated to continue making",
+      "start": 1653.509,
+      "duration": 4
+    },
+    {
+      "text": "more of these show me your workflow",
+      "start": 1655.709,
+      "duration": 3.6
+    },
+    {
+      "text": "episodes. Thanks so much for hanging out",
+      "start": 1657.509,
+      "duration": 3.5
+    },
+    {
+      "text": "and nerding out with me and Peter today.",
+      "start": 1659.309,
+      "duration": 3.6
+    },
+    {
+      "text": "Hopefully, I'll see you in the next one.",
+      "start": 1661.009,
+      "duration": 4.2
+    },
+    {
+      "text": "Bye-bye.",
+      "start": 1662.909,
+      "duration": 2.3
+    }
+  ],
+  "next_cursor": null
+}
