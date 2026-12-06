@@ -1,0 +1,12 @@
+Google Just BLOCKED AI Agents From Calling Gmail's API! #AIAgents #GoogleWorkspace #MCP #Automation
+Source: https://youtu.be/3VMOZK0uzzg
+
+[0:00] Google just told every AI agent to stop calling Gmail's API. From February 1st, agents have to reach Gmail, drive, and calendar through Google's own MCP servers or its command line tool. Normal apps that aren't agents can keep using the API.
+
+[0:13] Say you built an agent that reads your inbox every morning and drafts your replies. Today, it calls Gmail's API directly. After February 1st, that agent is stuck on the free tier's limits, whatever tier you choose, and it's breaking Google's new terms. To move it, you mark it sign in as an AI agent and point it at Gmail's MCP server.
+
+[0:32] That server has 30 tools, from searching threads to sending and replying. Each project gets 5,000 free requests today. If you need more, from April 1st, you pay for them.
+
+[0:40] But the bigger change is the rules. Your agent can't keep the memory and profiles it builds from your Google data for more than 30 days. It can't train a model on your emails. And if Google believes it broke those rules, it can cut the agent off immediately.
+
+[0:54] In my MCP video, I said for one fixed workflow, just call the API. For agents on Gmail, Google just took that choice away. The API isn't going anywhere. Agents just have to come in through Google's door. If your team runs an agent on Gmail, send this to whoever built it.
