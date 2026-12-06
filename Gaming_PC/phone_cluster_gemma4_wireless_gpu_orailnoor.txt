@@ -1,0 +1,160 @@
+I Turned My Spare Phones Into a Wireless GPU for AI Agents (It Actually Works) — orailnoor
+Source: https://youtu.be/reOeczuEzOA
+
+This is Gemma 4, a 26-billion-parameter
+AI model. Normally, you'd need a pretty
+powerful PC to run something like this,
+but I'm running it locally, and I can
+access it from my phone, my iPad, and
+even my laptop.
+Now, here's the weird part.
+It's not actually running on any of
+these devices individually.
+This MacBook Air has just 8 GB of RAM.
+It can't even load this model. I've
+tried.
+And none of my phones can run it,
+either. So, how is this working?
+Well, all of them are running it
+together.
+And I'll show you how.
+A while ago, I built an app called
+Private LLM.
+The whole idea was to run AI models
+directly on your phone without sending
+your data to some server.
+You can chat with it, just like ChatGPT.
+The only difference is that the model is
+running on your phone.
+You can generate images, too. On my
+iPhone, it takes around 30 seconds. You
+can even add multiple prompts to a queue
+and let it generate them one by one.
+There's image understanding, as well.
+Just take a photo, upload it, and ask
+the model what it can see. And there's a
+library of models inside the app. It
+checks your phone and shows you which
+models you can actually run. But there's
+a problem.
+My phone can comfortably run models
+around 7 or 8 billion parameters,
+depending on the model and its
+quantization.
+Anything bigger, and it starts running
+out of memory.
+So, I started thinking.
+What if I could use multiple phones and
+load different parts of a bigger model
+on each one?
+Basically, make them work together as
+one system.
+And that's what I added to Private LLM.
+It's called Phone Cluster.
+I've spent quite a few late nights
+getting this project to work. So, if you
+enjoy projects like this, consider
+subscribing. It really helps me keep
+building and sharing more open source
+stuff.
+Anyway, let's get into it.
+Open the settings and go to phone
+cluster.
+First, you need to select a master
+device. I'd recommend choosing your most
+powerful phone because this is the one
+you'll use to interact with the model.
+Now, pick up your second phone.
+Open the same settings, but this time
+select worker.
+You'll get a QR code on the screen. Just
+scan it using your master phone and the
+two devices will connect.
+You can repeat the same process to add
+more phones.
+For this video, I'm connecting my
+iPhone, iPad, Samsung S24, and Pixel.
+Just make sure all of them are connected
+to the same Wi-Fi network.
+Once they're connected, the app figures
+out how much of the model each device
+should handle.
+It checks their available memory and
+processing power and distributes the
+workload accordingly.
+As you can see, my iPhone is handling
+38%of the model. The iPad gets 32%the
+Samsung gets 21%and the Pixel gets just
+9%.
+Now, let's load Gemma 4, the same 26
+billion parameter model I showed you at
+the beginning.
+While it's loading, let me quickly
+explain how this actually works.
+An AI model is made up of multiple
+layers. Normally, all of them need to
+fit inside one device.
+But here, we're splitting those layers
+across multiple phones.
+So, when you send a prompt, the first
+phone processes its part and passes the
+data to the next phone.
+That phone does its part and passes it
+along.
+This keeps happening until the model
+generates a response.
+So, we're not running four different
+models here. All four phones are working
+together to run one model.
+And that's how we're able to load
+something that none of these phones
+could handle individually.
+I'm getting around four to five tokens
+per second.
+It's not particularly fast, obviously,
+but considering that we're running a 26
+billion parameter model across four
+phones over Wi-Fi, that's pretty
+interesting.
+And honestly, the main reason I wanted
+to build this wasn't just to chat on my
+phone.
+It was to get this working on my laptop.
+There's a server tab inside the app.
+Just enable allow network access and tap
+start server.
+Now, the model running across your
+phones is available as an OpenAI
+compatible API on your local network.
+Basically, this means other AI
+applications on your computer can
+connect to it.
+So, here's Anything LLM on my MacBook.
+Remember, this is the same laptop that
+couldn't even load the model.
+I'm just pasting in the phone's address
+and the API key from the app.
+And that's it.
+I'm now chatting with a 26 billion
+parameter model while all the processing
+is happening on the phones sitting on my
+desk.
+And it doesn't stop at chatting.
+I can load a coding model, connect it to
+the continue extension in VS Code, and
+use it for coding, too.
+So, yeah, my phones are doing the AI
+processing, and my laptop is using that
+model to write code.
+Of course, there are limitations. The
+speed isn't great, and adding more
+phones also means more communication
+over Wi-Fi.
+But the interesting part is that I can
+now run a model this big on devices that
+couldn't run it on their own.
+Everything is available in the
+description, including the app and the
+project links.
+Thanks for watching. I'll see you in the
+next one.
