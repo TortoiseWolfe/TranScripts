@@ -367,6 +367,7 @@ CMD ["node", "server.js"]
 **Runtime:**
 - [ ] Health checks implemented
 - [ ] SIGTERM handled for graceful shutdown
+- [ ] A memory limit on every service (section 8, from Docker's documentation, not from Bret's talks)
 - [ ] Only necessary ports exposed
 - [ ] Read-only file system where possible
 
@@ -657,3 +658,42 @@ When reviewing a Dockerfile or Docker setup:
 3. **Production Readiness:** Checklist of missing items
 4. **Recommended Changes:** Prioritized list with code examples
 5. **Improved Dockerfile:** Complete rewritten version if requested
+
+---
+
+## 8. Memory Limits
+
+**This section is not from Bret Fisher's talks.** None of the five covers container memory limits; the 2017 talk only says in passing that Java memory settings become the Dockerfile's job. It comes from Docker's own documentation (linked), plus checks and house rules marked as ours.
+
+### What Docker's documentation says
+
+- **With no limit, a container can take the whole machine.** "By default, a container has no resource constraints and can use as much of a given resource as the host's kernel scheduler allows." ([Resource constraints](https://docs.docker.com/engine/containers/resource_constraints/))
+- **`--memory` (Compose: `mem_limit`) is a hard ceiling**, "The maximum amount of memory the container can use." The smallest value is 6m. ([Resource constraints](https://docs.docker.com/engine/containers/resource_constraints/))
+- **Swap comes on top.** With only the memory limit set, "the container can use as much swap as the `--memory` setting, if the host has swap memory configured", so 300m means 600m of memory plus swap. Setting `memswap_limit` equal to the limit turns swap off for that container. ([Resource constraints](https://docs.docker.com/engine/containers/resource_constraints/))
+- **`mem_reservation` is a soft limit**, used when the host is short of memory. It "doesn't guarantee that the container doesn't exceed the limit." ([Resource constraints](https://docs.docker.com/engine/containers/resource_constraints/))
+- **Compose has two spellings**, `mem_limit` and `deploy.resources.limits.memory`, and `mem_limit` "must be consistent with" the other. ([Container specification](https://docs.docker.com/reference/compose-file/container-spec/), [Deploy reference](https://docs.docker.com/reference/compose-file/deploy/#resources))
+- **Do not switch the out-of-memory killer off.** Docker warns against `--oom-kill-disable` without a memory limit. ([Running containers](https://docs.docker.com/engine/containers/run/#runtime-constraints-on-resources))
+- **Measure before you set it:** "Perform tests to understand the memory requirements of your application before placing it into production." ([Resource constraints](https://docs.docker.com/engine/containers/resource_constraints/))
+
+### What we checked ourselves (ours, not Docker's pages)
+
+Docker Engine 29.1.5 and Compose 5.0.1 on Docker Desktop with WSL2, 24 December 2026:
+
+- Both spellings apply under plain `docker compose up`, not only under Swarm: each gave a 64 MiB limit and 128 MiB of memory plus swap.
+- Setting both to different values is refused: `can't set distinct values on 'mem_limit' and 'deploy.resources.limits.memory'`.
+- A process that passes the limit with no swap is killed: exit code 137, and `docker inspect` shows `OOMKilled=true`.
+
+### Our house rules
+
+```yaml
+services:
+  app:
+    image: nginx:alpine
+    mem_limit: 128m
+```
+
+1. Every service gets a limit, including one-off jobs and services behind a profile.
+2. Size it from the busiest real use, not from an idle reading: run the build or the tests, then read `docker stats` ([reference](https://docs.docker.com/reference/cli/docker/container/stats/)) or, inside the container, `cat /sys/fs/cgroup/memory.peak`.
+3. Leave headroom, at least half as much again. A limit that kills healthy work is worse than a generous one.
+4. After changing a limit, prove the container still starts, does its real job and shows no `oom_kill` in `/sys/fs/cgroup/memory.events`.
+5. A limit set by hand on a running container is lost when the container is made again. Write it in the Compose file or the start script.
